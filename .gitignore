@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Sensitive information
+.env
+.streamlit/secrets.toml
+
+# Datasets
+data/raw/
+data/processed/*.csv
+
+# Review reports containing listing content
+reports/review_sample.csv
+reports/review_sample_da_ra_soat.csv
+reports/review_manifest.csv
+
+# Archive
+archive/
+
+# Temporary files
+~$*.xlsx
+Thumbs.db
+Desktop.ini

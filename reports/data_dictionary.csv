@@ -1,0 +1,12 @@
+﻿ten_cot,mo_ta,don_vi,kieu_du_lieu,vi_du,so_gia_tri_thieu,ty_le_thieu_%,vai_tro,quyet_dinh
+price,"Giá rao bán, không phải giá giao dịch",VND,float64,9100000000.0,0,0.0,y,Giữ; không điền thiếu trước khi chia train/test
+area,Diện tích theo tin đăng,m²,float64,48.0,0,0.0,X de xuat,Giữ; không điền thiếu trước khi chia train/test
+district,Quận/huyện theo nguồn,—,string,Quận 8,454,1.01,X de xuat,Giữ; không điền thiếu trước khi chia train/test
+ward,Phường/xã theo nguồn,—,string,5,4429,9.81,X de xuat,Giữ; không điền thiếu trước khi chia train/test
+bedrooms,Số phòng ngủ,phòng,Int64,3,14739,32.65,X de xuat,Giữ; không điền thiếu trước khi chia train/test
+bathrooms,Số phòng vệ sinh,phòng,Int64,3,16963,37.57,X de xuat,Giữ; không điền thiếu trước khi chia train/test
+floors,Số tầng,tầng,Int64,4,33074,73.26,X de xuat,Giữ; không điền thiếu trước khi chia train/test
+frontage_width,Chiều rộng mặt tiền,m,float64,4.0,17058,37.78,X de xuat,Giữ; không điền thiếu trước khi chia train/test
+province,Tỉnh/thành theo phạm vi,—,object,TP. Hồ Chí Minh,0,0.0,Hien thi/phan tich,Giữ; không điền thiếu trước khi chia train/test
+house_type,Nhóm loại nhà theo nguồn,—,object,Nhà,0,0.0,Hien thi/phan tich,Giữ; không điền thiếu trước khi chia train/test
+street,Tên đường,—,string,Tạ Quang Bửu,11776,26.08,Hien thi/phan tich,Giữ; không điền thiếu trước khi chia train/test

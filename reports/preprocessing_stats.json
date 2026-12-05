@@ -1,0 +1,45 @@
+{
+  "inspection": {
+    "rows": 350075,
+    "columns": 19,
+    "missing": {
+      "name": 0,
+      "description": 0,
+      "property_type_name": 0,
+      "province_name": 0,
+      "district_name": 6120,
+      "ward_name": 50452,
+      "street_name": 141575,
+      "project_name": 260613,
+      "price": 13055,
+      "area": 0,
+      "floor_count": 288824,
+      "frontage_width": 160355,
+      "house_depth": 337973,
+      "road_width": 309457,
+      "bedroom_count": 173143,
+      "bathroom_count": 184590,
+      "house_direction": 236776,
+      "balcony_direction": 295071,
+      "published_at": 0
+    },
+    "duplicates": 2,
+    "provinces": 63,
+    "price_area": {
+      "price": {
+        "min": 300000.0,
+        "max": 881020000000000.0
+      },
+      "area": {
+        "min": 1.0,
+        "max": 24000000.0
+      }
+    }
+  },
+  "raw_rows": 350075,
+  "scope_rows": 77471,
+  "out_of_scope_raw": 272604,
+  "invalid_price_area": 2146,
+  "exact_duplicates": 0,
+  "preprocessed_rows": 75325
+}

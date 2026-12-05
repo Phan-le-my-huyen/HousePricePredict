@@ -1,0 +1,2360 @@
+[
+  {
+    "row_id": 25,
+    "fingerprint": "3f63758e3e8f523d05a0109e11589a2bcd016d96690d997653b0a371872fcf42",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51,
+    "fingerprint": "cf23f762eb0cd950834f2f3f8fa13a0a7e17238699d20841d6dddd76f9d6ee0a",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 129,
+    "fingerprint": "881cde9ec91d8c84ade3f1c3eea16d14be9b4f7194b305a94af7e2d75aa6c6c1",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 173,
+    "fingerprint": "389fd13e428ac9da8142ce27458c3f0a5b2617d91c2c008311268712a01d7816",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 234,
+    "fingerprint": "80a59f2fc9d264cfe92af813ab91398172945fdbf0f78be193835275f1339299",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 407,
+    "fingerprint": "e0a490ae0752e93ca9c0aab63726e43a0baa66e9c45eb6e0d2f7c8df87621e0f",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 1224,
+    "fingerprint": "065adb4265a5a94facdd1678cd7e88f5af2d836015b2bac841ad688c84d8e030",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45440,
+    "fingerprint": "2dcf12f1d868d872e23e3a9b82517e1c706c31b0db1ee257f77c761a4f297817",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46034,
+    "fingerprint": "7b3a36834535c9af4a6e9187e5ad919fed2565a42c69f11801dc219ec564303a",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46170,
+    "fingerprint": "b6d28a6bb792f402f3564435298e792930c8d814ebe12b8f098142240e385baa",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46346,
+    "fingerprint": "bedd97a6d4c38394cd859e4d749a7a2cd159e5f84c6b7717ff308f5bd1b2d473",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46680,
+    "fingerprint": "4298f266c6cff6acca9cb735abb5a7ccad59f4b0f5bbc7c11b3d3172d7a890ed",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47419,
+    "fingerprint": "48f3f247b46998440281678749bfdbef8a26dabc2253693213884f2e1dca935a",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47660,
+    "fingerprint": "e5474c23eadc81dd1705a4fe8650446264ec7e2efb8e2f64fe3ae464ee78ef4a",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47683,
+    "fingerprint": "4436ce5b544a1e3f335e93b577bd7bcf5b9f5da7dc5280395ea1f02868b84fa8",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47737,
+    "fingerprint": "0badd52fff482c7d0ca2924236f00d11db1d05a480c93b6265b7556427c16a14",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 48534,
+    "fingerprint": "b380096030e98e3af7cb055a86cd86822199c9dfa61e96f695e94dca9a500512",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 48947,
+    "fingerprint": "b713dcc86ca25cb86f82f412b495c277ee301cbae3c2d73ff7bd5a945adbfa0a",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49744,
+    "fingerprint": "709b699d5aef64548ab3cd9bde12160badcf9b1285653de572f4da926cfbe03d",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49976,
+    "fingerprint": "387d8d5a7845dd415d0e743156b8294392e854f75b35c1daf79154eb7f61d8b5",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50049,
+    "fingerprint": "4971e96ae006c7b65cd454072452eb82a238df4f0924f642e4f09cf714abfe22",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50837,
+    "fingerprint": "22e4bd9f2a0b713d4e80df7d070aecf96f841db5c27ddcf07d52dbcff7288564",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50949,
+    "fingerprint": "89c6b05288b404dad5c58ed817f674585e76b8472c59349a2ec4b51e563a8c78",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50956,
+    "fingerprint": "065adb4265a5a94facdd1678cd7e88f5af2d836015b2bac841ad688c84d8e030",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51259,
+    "fingerprint": "d334c8d5913f700bd85fc034d60dbe3536c0bb1129abbbef2e06cf2f143d8c77",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51295,
+    "fingerprint": "be8560ce45e38d7c1f0957c05681166a33f63815328c7c5f25d34828412a7603",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51598,
+    "fingerprint": "0ced596f48e5bb16a47b596bb86cfd1c318838afe7b9a3c907d2f16bb0a95fde",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51626,
+    "fingerprint": "e0d3fe9567669e36575020a3f69b4ac7a7f888b11fa1777af2c268d291593fd5",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51832,
+    "fingerprint": "b7e4ed370d2a34643d74acb42e8e126723905d9705efcca5b26d19fab1df0c1e",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 52083,
+    "fingerprint": "30f0941d6e956d50ffbf3012b3dc88fc20f62dfaeca41db6909d43ac10dc4572",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 52639,
+    "fingerprint": "f3fa62a56743914dce4e926d30d9bd04a30b6910b581b967500d537a2653a98c",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54196,
+    "fingerprint": "b39d8eec15cb4f8987066334712196645b4d70b23ea5bd94c49bd7861ef9dbce",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54459,
+    "fingerprint": "a10958f26badd0888605e24cb4cadc73d1d0dcdf7e995472b25433a106abdff0",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54695,
+    "fingerprint": "b0e161b57a03a23a988b270a5cc4b9a0bdb173b7323f4389058a7171d2b0eb12",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54796,
+    "fingerprint": "0495b596c24aca6b8e1a4412fd94431a92354e6d7ff43d71f28cb7dc92e0d4d3",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55161,
+    "fingerprint": "f7743b9d968e2b4deb0d58653519d9e5222ef0926db2b7ac80582fe42e4aa966",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55457,
+    "fingerprint": "6173b0bea155e37c4204584bec8b303eeae4e75a5b85d889b2d2edd78dd26001",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56237,
+    "fingerprint": "6de14d6aeb9256ae1ea2f9bcbf2d3846a22fbe2473563a97ebfc658c32700f51",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56495,
+    "fingerprint": "3bbbae3e10efe01b98b97d4762b0df7ad56d4ee53a9f954c4de2419d5a852ce2",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56597,
+    "fingerprint": "ab96e6dbe8d66911788d4eabf593b39a378c49f6ccd79c0db1dea8ffe12a3372",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57023,
+    "fingerprint": "bd7ed104c873a6e696406b11e0b2b03586230a8b2c28ad6f05130c9d86e140b7",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57085,
+    "fingerprint": "c3f7736d3acd3b5b42bb887967a70f4251888f1c8ce57322c4340846002ea8a0",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57217,
+    "fingerprint": "d2bb6f5df9baf5158ce470f50fb1f4d31f75296d8861132a2236edab87beeaba",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57293,
+    "fingerprint": "a8cc1f53153a9ddeb6e51d3a357a8b3a47d807a94451041317c683891c3d3098",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58008,
+    "fingerprint": "5a70d5f58336c454ccf1ac8e650199d5c49fd4f06eee919937682131a29c4e20",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58153,
+    "fingerprint": "3024899ac81fe6f2f9afab3d78241f962a16d6cc486abedca3008d091204607a",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58590,
+    "fingerprint": "2b046e8d5359a0919ed38c57e43d9ee8601e0fa86213d5239394b710e9036e68",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58705,
+    "fingerprint": "ee583e55e805feb6e23d5a8456366ad6e479283f66846b57b19d360257731ed4",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 59207,
+    "fingerprint": "12342298e629f0b4ec572d8ea9840b6f23be90fabbc85732dc60c0f9d45dc0ea",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 59733,
+    "fingerprint": "fd0cfe786ede8c9ee15f53280cf7b9de23c458259807df33723eb44d62e2542c",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 59913,
+    "fingerprint": "6904a15f1104b71c873c17ddb2d3b7607df12ee586d4b4d8d069e1778842821c",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 60953,
+    "fingerprint": "ae792c27c4c231a3e52d71ada0f115a38a9ca0fe9b644df6c5d53d61768800ec",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61888,
+    "fingerprint": "b858d8831bab251a89e696c0bc4348c49b2383d431ab67db0a2bda08ac3eb7f3",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62152,
+    "fingerprint": "a9dda6e04b7b98a65b1147db9942a3936eab55e56f3d13055e43494f88128ab9",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62166,
+    "fingerprint": "a69142c0ddddffce940c0ca4e4d9adabcab6339d2860b91c3ceb2ae38740dec8",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62276,
+    "fingerprint": "85cc0ecbe418d702f01dd3a06c9ef5b91cac1419370cd562af5d880b582b2c94",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62937,
+    "fingerprint": "231929d8f62cffb6980807defade1afdd4a894f8af3d71752cb853cd45bdad28",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63024,
+    "fingerprint": "83250f09e75b8ecc7421318954869efef758e3ac5c7ac04029b931168950c399",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63129,
+    "fingerprint": "2e15cb6e69b8011cdcfa3670c8f8e4365b3bcea3773742a1f12e32219547960a",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63255,
+    "fingerprint": "381b59918dc32e0c34c8335a9742dd670e5b8870864b550e4744251acc95e4a2",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63319,
+    "fingerprint": "b2a39e49d8bb6229061543e349439c8982c43ca03d408d132114acda1671b201",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63331,
+    "fingerprint": "f9c94110594394c3c402e5125f505cd044c2c09d8c94b67ab8ed26fcf6d2c83a",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63517,
+    "fingerprint": "ebd813143af89629b373e884bec3613309629ad44eb44933a00cf3fd64b8f490",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63945,
+    "fingerprint": "218af131f57bf367e9795259689ccbf8dd5f482009903bfe91ba03702148bce2",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64453,
+    "fingerprint": "4261e21000df551292110f585022b4a75fa99ee78cecf504a4eed670f92936bf",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 65098,
+    "fingerprint": "f34773c63094251099dbd0aa9b2726c571b09b1523d597d16c6af97fc40ee86f",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 65141,
+    "fingerprint": "3ad1ae580200d1fbe5245320b46ed98c73324210330dc3128485593fb064f2b5",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 66996,
+    "fingerprint": "285d5df994fb45b6ca3bf5e6f23e06dfe8db31e6a10ab974d9fdfe695fa70ca1",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 67465,
+    "fingerprint": "bfa9b67d92a6a7adb6adf57febdad98c601f2f6296111eb3803a2bff63ba9611",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68710,
+    "fingerprint": "dc510a42aeb7fe0f8b46d1597b8325d5f5bde05e7c7c60fc41144c89dc868eed",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68984,
+    "fingerprint": "3c0b9db231154148fad26532ae5f587347e097710843da0f373b16ee9aee1412",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69066,
+    "fingerprint": "2c1dd0139cb6a97cc62704533eeee7712f686242e6aeea3201017ee001bc5c45",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69183,
+    "fingerprint": "c76586e459aa579c78484252cd32c9fa58a6a6ec5206a6493676643d0aba1e12",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69566,
+    "fingerprint": "1904cff319f681c9881f0e66ed5463ab2086b4e3956c8df1c94373cffaae5b34",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71126,
+    "fingerprint": "c32dd861cea978cf4c517b12df92b6a8ba25f4ffe058fcdb79eb4e9ea0760b8e",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71207,
+    "fingerprint": "25728a97742e96406a8aa87206f05e90ccda6132186cb4726ea28d9c8d0fa017",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 72097,
+    "fingerprint": "c921853572edb89091d2662bfdf4cbb37486da27c907774ffa04c440e63c3265",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 72500,
+    "fingerprint": "7699c6face20bd19abf0994c7c7c76da6ebdb7177601f11f36ed70cdcc68e514",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75397,
+    "fingerprint": "568919ca48ce9fbdb4320b1babc52c8778df02fd9e3917e9aa0e04f88dc60765",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75933,
+    "fingerprint": "a2d60f4c4711fdd409e2e068876a5cda5050467963415393c108c69f50851814",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76850,
+    "fingerprint": "25728a97742e96406a8aa87206f05e90ccda6132186cb4726ea28d9c8d0fa017",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76857,
+    "fingerprint": "1e550978497bc44e1684866e9c57b2213f0f06836535a9a9ed2c74e11cf5a4f8",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 77216,
+    "fingerprint": "fdf11bf81768330a7e2768c935c2593c51cc15961e3ba4ed293b5252a8f76fad",
+    "decision": "CHDV",
+    "suggested_price": null
+  },
+  {
+    "row_id": 116,
+    "fingerprint": "bd5d4db532074123a3ac694eb8e921fcc6a82da0ef30bc6e5f3c7e672b6461c2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 156,
+    "fingerprint": "53410b52f44fd85034549b3efd1410004b865e13125b1c8fd807b2ee09843f56",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 219,
+    "fingerprint": "7a2c6419aee832c521daf51aa2cf886488246a8636b0026ef857b95c3dbbbd96",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 247,
+    "fingerprint": "3aea2778bda712d798f3e30fba94974602852db3017187a5d0caec698bb0b0f8",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 254,
+    "fingerprint": "654db8af333e0920e701d4bbd3e7bedf07ee3c081bb484a9b879ebc0029b4e7d",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 298,
+    "fingerprint": "c214a1543e863b576e18b618564860860477edf21528061d96b32dbbb5b5dfcd",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 316,
+    "fingerprint": "96e6896d11e2cbcbee22e0665e12466ac33dc028c25a4bc22e127276f9ce86dc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 359,
+    "fingerprint": "ec98c57a49f815c24479fcd7e4eb5ce1c2e58fe4d73d0bff5526f923363bc7c9",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 477,
+    "fingerprint": "1f15468df295fdc2b9d955e30bd42aff22388c56047698ad0da0c4a430befaab",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 501,
+    "fingerprint": "806de5f887c99053a3f1949485d4f29c1564a0cb622e3efa69e3618aa340668e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 592,
+    "fingerprint": "cdba54fbf7d17a69aa33a07456ec2a773c6cddf414ff51fd1023d181077f8ba4",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 796,
+    "fingerprint": "850c68068afc6935d5d7486527e71d62e76ecbcff455e1db0a12606ca4668f20",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 864,
+    "fingerprint": "6678b9912528e97dfe60708e87bf9986c0e729623071e5b9dd2df0eecbbccacb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 1193,
+    "fingerprint": "77b4ea47f3509e2e446efeb4b1091959bcff26c05317b2b56c8495fa95287e1f",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 17597,
+    "fingerprint": "8040e96f7fb359b612f18dcb39d536594017c9109d99b78762c4b1bc90e35bae",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 44954,
+    "fingerprint": "f480a5e2b348724107d06da213ce88370dac558a718dc5df7669ca3b766fbbdb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45087,
+    "fingerprint": "a5dad6b63635eaaa926607419c2a8306a26440ebe9a89e72c9202276522e8b73",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45178,
+    "fingerprint": "f38a299bf165406280432c94d37a76ee79af1d840464e13a82252724eff03686",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45556,
+    "fingerprint": "7b87c70cca6dea982efa0648d244b7449e332867f818b5718f94dad7c115573e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45584,
+    "fingerprint": "514105151ce902a17ceef3893e7e62cfe3260b2395aaf768f85725669e76bb42",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45646,
+    "fingerprint": "c28a219a393f1f5315f43840369ad42b48004a32fd49c59575dd91cf28cb0f22",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45704,
+    "fingerprint": "f63126947bb8ac6055721574e19c8f65f429add1186c5502c304a315e64b22cd",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45849,
+    "fingerprint": "9412b58994da4374844419037586ffaafda0414d7d495348a331df8944c4e59c",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46172,
+    "fingerprint": "a4054df1067dfab3383ea972312dd5f9b78bd1e153a3581b10e6b68525f693e8",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46268,
+    "fingerprint": "3e8c5ebd73f752f12a4303f05cfb0237d349b96a22785bfcbb7d12ec760c0345",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46357,
+    "fingerprint": "77ded449b045bb2d96af8bc01d422de1b6a2bd34e3873339665fa678e5fe4a38",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46592,
+    "fingerprint": "e3f9146c556496ffeb5e506c8ea7b9a5edb071de78ad996184a3dfcbc61a634f",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46679,
+    "fingerprint": "1aa619146c3c21028b57560e94fb7f1df04e68d474db5494c7aa3cfbce0cc73c",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 46860,
+    "fingerprint": "a44b9bc69fdfd88f16bff66f1066148d4005194ad16310b59d6c5a946015e829",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47017,
+    "fingerprint": "18742124f07c777f31752ee42f9539e9452a1ad99bcba0a04b75cfc6d9903334",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47217,
+    "fingerprint": "39073d77cea88a90a4fe09edc40ee90409bfa82037109cc1bd55470fbee2347d",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47359,
+    "fingerprint": "758e0d66abbb7bda553178fbda32380881c80f847875f58978751efc9df25676",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47450,
+    "fingerprint": "cf81cb9ec32c921c5a923f168fe845554995a9ed37424b865691704ab8e3b4ab",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47500,
+    "fingerprint": "ad25e76b89da1fb3c3f70546055ab6e76623295a308f98bf406852ddba862346",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47581,
+    "fingerprint": "0a831aa4f1ddbd0a23ab77b445a7988f255fb184ce4027e1d55b6acfdc8dfb97",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47624,
+    "fingerprint": "9eabdad6e82be9731fe216818c4df3aa505aa165e3bf3618980af410d78d72c9",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47775,
+    "fingerprint": "bec38115c032770f02f108f2c1298aa6656f632645629e0457e52489fd26a6cc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47903,
+    "fingerprint": "ab19ea7b57c26d1ea6931ac06b8c0d5cdd828b18070e75fc58e868c5e704aab7",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47911,
+    "fingerprint": "70d542501b72814648ef1042a48513275b09cfa1326b5f07d54c3c9e2bc33a63",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47944,
+    "fingerprint": "78328dfa25c736e21a42495ad769f21bf002392e520681fab3cac93a5809b738",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47953,
+    "fingerprint": "e8f325816cb4c41b8becf0d526f0e67033c8f3546f1890a928df3a4d628f9643",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 47963,
+    "fingerprint": "3f6ecaedfb7c14d763ca5efd9a396a53af379ec5295c4d68ef718e3eb83f126c",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 48143,
+    "fingerprint": "74ee1930c9b5d5a50835b9cc721609a09df67fe689f9b9fd18f0988e96108f33",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 48776,
+    "fingerprint": "8dbc2169680e633552638be1ba9b8fe5ad4829b121819f048c79bc476f2f2b44",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 48954,
+    "fingerprint": "99014c26636bb5f93d228af96e56619e8301d1bf915f88e30d423bdcce49be60",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 48991,
+    "fingerprint": "03f9b2c7c252c4686276a8f58b8ade8b2b665296612f0f03950c7a989bd53103",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49475,
+    "fingerprint": "4b61f55dbda0eba08039bfbbd07d17eb14d9f49d4a4c4becd3970e1e829c3d5d",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49517,
+    "fingerprint": "e4c79be92db8e594e09eaf365562b475b37c7b9f7b387642d62716570196cf02",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49579,
+    "fingerprint": "abf658aa653ec735e4d96065bf951f31f3cc4e02cd3eb58a1930620fa76301ca",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49615,
+    "fingerprint": "2d30c13920e74e540cddb67a5b96ad160382cbf288d1ceda72d69a5b919a2f50",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49681,
+    "fingerprint": "5f359041273a6da79666be43ecaa1182ceb0a0ae7ba5c16357a4d2c435a0eb17",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49709,
+    "fingerprint": "11c3d84acda760e131b16757fe7ca0ec468415a03570f48ecf6ef8fad45150be",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49779,
+    "fingerprint": "e37dd00636334a79c8bed7fbbca1bf1a7559fc99e19db0a822d8061ce40ec104",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49803,
+    "fingerprint": "48f29a9098f6dbafa6f8edc5df190a38d63568330b98f16d8f5e40b56c1bd592",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 49932,
+    "fingerprint": "69fc7eb071d33fa668f41057159713b135771e9ad2f75150cff2f81ea9343bdc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50027,
+    "fingerprint": "b73d4ce35034802effd83c09a875f9f88ac10db6050ebe86204b6dc57d266bbc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50143,
+    "fingerprint": "4b6abbbfca21e5162f24adc1d3d1db46f9600d5d1a66d147418d0e7ba83c28e0",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50382,
+    "fingerprint": "8b61a14d4779ab37aa134b9b93548982c7bda7f2907a5040be9442c23df01c94",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50612,
+    "fingerprint": "7e700b5495173f51db09242f162e7b1ec9dc2948f8a3e59d64e4d04bb1fd62aa",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50629,
+    "fingerprint": "752062a8dbd866b3ec3d6bd5a59447580e9baec8c7c2692a46d7c516b407d2c1",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50652,
+    "fingerprint": "be3f689b9cdd901e87892a145ff19946eefe51b05ae63ab955786fed91ad1c4a",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50675,
+    "fingerprint": "f10156382dee5d6ebce0e8f8c04196c6bde3f07d993cf1ad4aa48e0f5ee9430e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50827,
+    "fingerprint": "c0574c17de47d1404612201ce4d6c1ce4e4651cca8c3d64c970a5288383beca2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50849,
+    "fingerprint": "3d58715f387877aaa084feb186330d0c0736373f1676b51f9a56d92539af28ca",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50986,
+    "fingerprint": "b334c3dbc71b2497d13a09c23996d3a326676bb2526c2b6fa706425a274d0a81",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51009,
+    "fingerprint": "47a23fd24f3527efc6be7a030a6ef43b1759410915bfdf877d01733e4cf30ab2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51180,
+    "fingerprint": "963d4e4fe6a52767341076001464236e125ad07d0dd8c829e41296882f9f9ec8",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51264,
+    "fingerprint": "8c2e95a80c1bd113155c9d3d222940760076e05bd4d948fe707de74bc0897ee2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51678,
+    "fingerprint": "f8c52d0eca1713e5193a312b90daf8e0132c64c45f5548650a5ac09169157de7",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51838,
+    "fingerprint": "d5c6b3de3038fe953c7372d094b1a927be23ae4c1b12059e5f36471ca2c92050",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51896,
+    "fingerprint": "482a6d10e76243f1389903244d8d9a270339fd93d82b076fa7ba5c3346e41f80",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 51935,
+    "fingerprint": "3125a560f591df8c4621e6658ba8a460fb3538e55ddc3bd9f459713b43130d7b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 52571,
+    "fingerprint": "7ba4b255ceff53ce4aa5d411d2bb8f6061162577edab127ab8fc45cba856ae61",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 52644,
+    "fingerprint": "ce376c4a76025367472a4096c5434337ef4e5aa4183f49adca825b02c8d4cde3",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 52656,
+    "fingerprint": "b173b96d1fac553843e19238b14ec53f4e1a012b854cf227f8276df9d7400ecb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 52687,
+    "fingerprint": "c8c60cb08797fe1b04e1338e78398f3ed2b7239ad1a1e28bb68390f4d237bcb6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 52741,
+    "fingerprint": "94ee4eb4c39cb02750ce71eaa4b6e7d9ebd9eca3cb375b0ed66cdd7ef70d853b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 53066,
+    "fingerprint": "d19f5ab55b5fece8db0984229b9bf1885a9ecb2556a096e6dfff53efd447740c",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 53077,
+    "fingerprint": "2b6a2c9b7138a197dc670a409032939e91a445671272358385a3623046f4ba68",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 53185,
+    "fingerprint": "d80f5d6d123bfe148a48206511949071ee234627a130c56fca23322d0850692c",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 53190,
+    "fingerprint": "c1a0c9b372aceb5861a85e9f2e271a2dd23ffd13db5aff5d0767df61b0e9c071",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 53488,
+    "fingerprint": "b0243514617d176b8eb0e2fc95003ea01f37ada8c60daed8fb28791771df550e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 53591,
+    "fingerprint": "25e3febf64045548d28b8a153229c658033e52a1fddcc3c4522dbab0d35d3abb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 53696,
+    "fingerprint": "40ac66195dc7e01df2aa17c366bd55e0f3746d87445ec1a146ec0bec95975679",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54008,
+    "fingerprint": "f0c501b433df4455e1cec8185e7d85762a13d1a9d55b3ee39980727bb8ffcc62",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54088,
+    "fingerprint": "d7607d5f0dbbaa9a2a6f325d7d74b1298222c1ac588c4828ddf8968c9817822f",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54447,
+    "fingerprint": "3385360ff8be0f93c18ba2f0ddcc9f0b7cf1a3b1e59fa4e498c91767ccced335",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54561,
+    "fingerprint": "21101ffcda216a95889fef4d039db7b2c67ab16dc772ffa3d0a411113cc63288",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 54592,
+    "fingerprint": "41d9ca2b501cf017e45d247f5c4cf2dfe44f7bf4e51f4631395e30144878ab00",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55071,
+    "fingerprint": "d39d7d728b4276e9f7af062e0b15fe2baba698993d8658a588ee0b346265c276",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55522,
+    "fingerprint": "2c4da9b2cbd8bfcaafd802a73c17f3d8adacd45f67fe06ceb9edcead9de8ee46",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55615,
+    "fingerprint": "83b8358bcde902e9db803a2425c240a330d73ba4cb753fd09daa8bd31f3d5bda",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55643,
+    "fingerprint": "7b925866ec0601d5952326da556a81261037c7d38360a3bfa5a4ef3efee6590f",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55820,
+    "fingerprint": "c86dd6fcf0d0dd335ae55cdb0190f18ecd1942638c0dfadd577caa8cd46865e4",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55919,
+    "fingerprint": "3b9b71ce35fcac09415f636f91d3417c1ec95582a78db38fb3f9bd2af30b72e7",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55923,
+    "fingerprint": "7fcee82af9ca740c240f4d3548102d2f82e91b6f5e714f88825c7494cf8d3e96",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 55986,
+    "fingerprint": "b268c06bd229fc9f44b83e5205a4e4d7a01b990378be2e544a30ee799c133460",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56232,
+    "fingerprint": "93f114e82fa996180d131de1877151301c4f520e596f9fc1f8ae33551afc148b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56275,
+    "fingerprint": "7a30f94773db457e60effa26fcfcb7bcd6ad79245f7d0dca425a34acbb7e3c17",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56315,
+    "fingerprint": "a68b4e5b96ecc136ecf551fd906556f4c31ad62249854fe2881c74f3fed406cb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56512,
+    "fingerprint": "8c731c028fb6eb70036b336f4e7f1e6131dea1cefca3143b4e271fa5c65ca485",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56823,
+    "fingerprint": "f65159925131d3d75fbbfe8879859cbc878e4c3bec83d7aa1fc0676a18149304",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 56912,
+    "fingerprint": "9107c5770ad80e1de42dfb0c04bc6a7c235d14de81a7ed2787f45a4c4215a2bb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57044,
+    "fingerprint": "da48da23fdcb0a8f86dc595ce5a5c48a885efb66ddbddcff3fff4679442437d2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57073,
+    "fingerprint": "8f05b9a73e85c41dc485e41531f9e4707a5ee578bd5bb89e815c04cd684b5997",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57101,
+    "fingerprint": "a5c62436d16301717aaf2141f33352a54d5f76e0c5467b2edfcf4e9df280c3fc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57103,
+    "fingerprint": "f71f35f6b6fa4f67439068ce6103b9873485d662f825ee31a44c462f405de9f6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57141,
+    "fingerprint": "fff317d84987cecfb48c831d3fecb24a4af850cabaa1730b47cf50e080e32b4f",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57160,
+    "fingerprint": "40d6f6b01684e167ffbd9beec5d425a30d6529fb06459a2e910cf8a3876ecf18",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57265,
+    "fingerprint": "4f1cfdead946a9d47602605a0dfe633f55ef61893180d9b8dd9ee2c648507ed8",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57278,
+    "fingerprint": "358504e903d6adf4c21583500c0c7ea134d6318c8bff4e97172c2612062b9d11",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57408,
+    "fingerprint": "bbb215e1713ba2ac5b6a26c0d32b303711613606802d26e39214f95a1368e7dc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57564,
+    "fingerprint": "b330f2986d559cc053340dbe83711b33ee5bb306e4f70ac807433ed68817bc66",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57614,
+    "fingerprint": "f1884179775fe5f4473b37824bb03cb1f3af2cde9be938c8c3ffa41b9d2bf2d1",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57711,
+    "fingerprint": "bd43b71f15116fea44cf380c4add8526f5756d9926ab6d66bcee3490ced8582e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57797,
+    "fingerprint": "3a3208f227efd18cbf40f9135863f125fa3f394565821ac6bf8549b71e0db6e3",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 57850,
+    "fingerprint": "8f1857786cc2f6b6da5d9adfacc44e7d504eedb7bc4eb926658ef10a752fe131",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58117,
+    "fingerprint": "4eb704d609b2064b77b6f445434afb4eeeed78e5cf4756bb6e4d07a4c1c5fcf4",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58219,
+    "fingerprint": "f6df8f831ab030df04085601a8db38482199ebc3ae47ca1d606b7668600f6d07",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58656,
+    "fingerprint": "4277b3f1c1157ee89d2878c7dd7196e26a80480c1fea7d563252be309c42c90e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58791,
+    "fingerprint": "c4b5fdcff107327e54c5f734240f86d12dbc345ac7901eaec2cbea292b04e3da",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58862,
+    "fingerprint": "155139561edba0d8ebfbfa71b294587c1f0aa64d9d29c041e089f5aae1ef43f4",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 59427,
+    "fingerprint": "b571ef64df613eb08696168ec55d0c6297c7fc8a5a962b17ac91bffa05285c6b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 59605,
+    "fingerprint": "3e64aced66520ad28ce4e29301e8033b5dde70921ea4285b1615600b56221492",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 59711,
+    "fingerprint": "1a9394339dafb1404fc305be8042ee86ccbcf7931a1d3a43c51b093f6c1a7a6c",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 59726,
+    "fingerprint": "379d40657e0aaafd8b7a47324ae25c32866b12b36555dde8a6677a38394151d6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 59987,
+    "fingerprint": "b7548319f69ff21d30f9de8f2f958954de9e9b7cf66da279a46a9f2edd64e0d0",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 60255,
+    "fingerprint": "2e418ae4b802a501eac6e62fd9488b585970fb73bc67cca520a80d4495306f15",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 60293,
+    "fingerprint": "748160e0080258c158c6917cae2f22ac9969584cb0c767c164f383e66ffe19ef",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 60546,
+    "fingerprint": "1f47b9e44129dd584700289b0f8056f134c276ef9fbad77594b64d36f4fc1437",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 60715,
+    "fingerprint": "366dc854a9eaf2d4886a4e003534d39c9befc401771685ba45e7dacfb265e400",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 60937,
+    "fingerprint": "ba8a50af2c4451757c468eeb54e72aa13637d43efd67622760d01b1006dc0e19",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 60947,
+    "fingerprint": "6618b42c494c92d77d3a4fc6b69719bd60c49ae17d02929ebd98a39e599bbae1",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61101,
+    "fingerprint": "908d2d0f5f15241c4f881a0236d8beeb094163e1a74dc83a622b4c4053d5274e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61275,
+    "fingerprint": "14a2cead0a562f5d4d444e6779822a009435b31d33375f70bb654391ef9209a7",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61493,
+    "fingerprint": "eba58ce73d5937f7533db1bee2d5f63d8fcebf499857a186745fd28425845694",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61607,
+    "fingerprint": "3921be3976158bf9a2a678738c9ef77401f8019516258d0fd580095e7d2e1cab",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61623,
+    "fingerprint": "f8f9600c0d2bdbdfacdfec78995f50e4eac0e1ee614cff7df582a6bf7ced52f6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61637,
+    "fingerprint": "e47400e338a994055ce09df8128785d6b659c2cfa3454a71aad31e8fe87f2cee",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61665,
+    "fingerprint": "81dddc24a761647190c70133b2e6a9e8cae7c24a8712a5787c613d04481111d9",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61687,
+    "fingerprint": "17a01dd371a9529cd1aacacfcfbed424fed9985e550e9b7d52a2f358dcc29813",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61786,
+    "fingerprint": "8b6788237935fea8049a390b4bb76dd38a13aaecbf2690fd944de76f20580db9",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61791,
+    "fingerprint": "e2c1bb693d706f084aa4b017627d86611cebdd45ce650f09cd7afc010f21a5ca",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 61933,
+    "fingerprint": "4979fb8a414113946063496b1dff5196e51a75948d8b73efbedfa317fdd5f442",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62094,
+    "fingerprint": "3f1df669ea5dc995295ae666bb12996fdec8eba10264a36ed7794b6b97c192dc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62146,
+    "fingerprint": "7a55ec45daa1f1219c8d6cf6b8322408ab645dba057cd6ad43f72b31e158584b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62320,
+    "fingerprint": "c63580146e0374256dd57677add291df5a42e92ad71163f4d09f22e032d1fc61",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62360,
+    "fingerprint": "083f1ea7bf6443f6ce6d1aa33a42deb7a05389eaa448872797b032dec8d34aa4",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62380,
+    "fingerprint": "e77553f88bbaf6173a46842937f6f7c46bc09e4365a508c4cf28e35a4dce9efc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62437,
+    "fingerprint": "d6768a2376eb7d6229afe862152225be2dbf34b08cb53e5d45b147fa92b72af7",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62682,
+    "fingerprint": "80611b702f85d7226d4bab25b6daa96377d47fb7dfb0af4b6b5c5a72d11c5ac2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62708,
+    "fingerprint": "434f08b9ac3ccac06a6ce7e9a45760ca3a116a89d3b47c4be0300a3408a5f7c2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62756,
+    "fingerprint": "2883561aaa3dac9c171e11c9ade70a7aa159afbb8559449c660bc80370b2d2d5",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62762,
+    "fingerprint": "0af1267b6e02dacdeaace748c51254498e6ec0ba63b0b4aadf3e1f12b2ac7ff6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62800,
+    "fingerprint": "b7548319f69ff21d30f9de8f2f958954de9e9b7cf66da279a46a9f2edd64e0d0",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62894,
+    "fingerprint": "5d7a42033c2a9b9d0f9f3d51319dfdf3413a43d7f690a19796c3ea830c6cd495",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62943,
+    "fingerprint": "8a22f753a1b5c84df34bb949ab99f6591bc59ba4ed459cda7de23bc310a58048",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63067,
+    "fingerprint": "7fea6d1028015e13e08019e40b0583fbe6cc87c5d4bb87c1c62ccfde86db418c",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63256,
+    "fingerprint": "efabfaddd9dce76c4014e2d9f78d99d1c9f8d886991fac3ab4160b16d8c5cf33",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63477,
+    "fingerprint": "30f0bb9a096da021b2262975b5b19ad542e594a193a547fe84ba7843be972cb6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63598,
+    "fingerprint": "ed879798ca33eaae65e179599e26892e3aaa4574fa918b52d7466f4ec79d47de",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63644,
+    "fingerprint": "cf8e585378b7d97e0a074002dcb0b181e9c351067d5950681da1a10996e4b96e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63679,
+    "fingerprint": "079e1b1ef61089cb9272df4329349b5b7f9d620e4d69160f4ccaf0309bcbf98b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63802,
+    "fingerprint": "99a3b6a9a0eef1d1fd19afc0b52e64da1d8a55f735b335d7fbb83a0f98454ddf",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63841,
+    "fingerprint": "36d53ba015c27a96df6913cf190fb3d07afe1f5a2f2cfece2e06a6e217bd2df6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64258,
+    "fingerprint": "c952e55583159782ba48d65775b5ba06a05d53d213e83fa826dda0e2e218316a",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64351,
+    "fingerprint": "d749ff819d74486c5561cd1c40110e89856ff44b07fb2ae1abcd6baba34d85ea",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64363,
+    "fingerprint": "6d8ceda7c64d37c60f01e21db273177728d4e0f7c36fbacec024c62b45fe0e35",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64438,
+    "fingerprint": "8a682d98ac1e5d7fa484a3c6ef386e88c526ec40623aa490979cc466cc289dca",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64554,
+    "fingerprint": "159d7c1b8358ad0371b51c821197809bdb7323d9f5cce59310587f23a35d7572",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64679,
+    "fingerprint": "81551bab1af3ab8c2b47a67957bccdc68461614668d18924e4ccd87cac0ede27",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64751,
+    "fingerprint": "6222b13422bb5c2f73f6fc24bf5a5472f8b58f608a89869a5c257b6265f1f98c",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 64757,
+    "fingerprint": "5fbe382969d3d9dd1414600928fd4313cb5693005f4a57c797b4cefa72c05925",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 65158,
+    "fingerprint": "441da4912a3b17916048ee9f974f30e2c3db030d40b0bf26257b0ded4c4cd828",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 65284,
+    "fingerprint": "1f1baf48d5685f17e2e5afc5c108e21e6af10955c2eaaf98922d7fe1ab88715e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 65409,
+    "fingerprint": "d151de34454169e3761b9e7485eb0dacd191aff2f62f659da2f3042f7e7424be",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 65560,
+    "fingerprint": "02361d5ce46fca800f23fc7859b5b1692d8fc6f81eadb6f4bed6c951c24ab8e4",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 65873,
+    "fingerprint": "1c973da870cc1aa5f0f5325d3027da8bcc1f52921835a2cae620ab95e0b1792f",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 65896,
+    "fingerprint": "8cb47fcf70e5678512410cea53d4bee4e63561869e43dc6b5ba9c4e5bd9190e8",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 66448,
+    "fingerprint": "ada3cfc5f3fc65dd3c10c6960db8a8697022ee8b27c06f8e56d0e4e571c67321",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 66601,
+    "fingerprint": "cf86e7a9542422eda56a75579d9121639843e35e2804d6dc9c70487b9f6301c5",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 66729,
+    "fingerprint": "eeb476e6f43134dcccae0d79cbad1c0725768b41d36858a8d02933791683ff4e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 66922,
+    "fingerprint": "dcdd9b6683cc217fc1c36249bb62d5f5fc7fdf47352baaaf39b093e4ed901f8a",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 67014,
+    "fingerprint": "aeacfe332cd12c2b5c95a3d01f0b0ce4a84fa5fff1f6f89784e6c541a40f0aac",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 67072,
+    "fingerprint": "138d543f6c0dcb2253a80c980c58a1292ef64788c0ae0a4dbf0bd3f633113547",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 67398,
+    "fingerprint": "5bed7b5e8f06ae0d108caf02af9f9d1df1b206388963622e7a495563d8d61d80",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 67532,
+    "fingerprint": "2e2ff49d9275fda9d30c27679f5759abdb2ddeaaa5eab3a96117c2149de7e5d0",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 67653,
+    "fingerprint": "94abf60fe6911ff255a852b709705b940127a592b94e51f79f4a4f198a0b99ba",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 67912,
+    "fingerprint": "ab878b0a66707b7fbf2930ded85300b410594f6ed0c8c51ce60f318a19b27dd8",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68103,
+    "fingerprint": "1b5dd2de3b3b44b69227d7e2b171ecf804fdade0c6da42e55fefa2ab5140a7ef",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68175,
+    "fingerprint": "5dc49ac6cf2af4afd24aee31ca0ee773d8b7af9850fa5c1679197f7189308b47",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68370,
+    "fingerprint": "a99a77f0362b4871f59491700224dcdfae5edb6516f8f9174e5f2c5c88199ba2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68426,
+    "fingerprint": "10d628204e718c76c9b67dc0026dc988430e4ec7e1121f1104a393191d572975",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68445,
+    "fingerprint": "59de86cc6ca27668ab78e3942d78d7502f9a05b8d17e95cc5fe90c7f71c6fc10",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68693,
+    "fingerprint": "1737601e1cc76d5742d8c96ac697a1519c5748c76b9b69dd00d10c8809b21769",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69139,
+    "fingerprint": "ab9f470d61c5294a9e3b01c5b257326bae599ff640896a448a07d30b39d24509",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69203,
+    "fingerprint": "8a790145c24a73316d505e1efa4609ed8e6afdba974b7a4087ee5a336668f722",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69275,
+    "fingerprint": "5a54c4254cbc564702c1f10bbbd842a743a4a9cf36fd1ad6166a929b4069246d",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69315,
+    "fingerprint": "581fa4caa51139a0dc4c698079a9b08881106779b643dd739f584fbb2d2449c8",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69332,
+    "fingerprint": "ea9803da8ee8cbb1c9d13e16dfdbc278acd04ed1c21e3398996d32fb8669061d",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69374,
+    "fingerprint": "bd2858f6dde4509df95233fc76efa9ed274417b0c0d1f24cebb65b1a9e86269e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69426,
+    "fingerprint": "1eb89b00cc8bcb8f283d2d12cf8847ca899e40555b15c16d41595cfcfe883873",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69678,
+    "fingerprint": "10670b4b1104b99af06f42e1672ca54133fdb2218ad1c63b0c40b49c3192d0a4",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69737,
+    "fingerprint": "70117a6bc8ef08243d9b662efe6af27577e9efc34dc980bb3ec3a1e4405b9c79",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69773,
+    "fingerprint": "f2694d4d3f697ea9ec790f7817bea6fe37128a8968706185069621a84ecadd26",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 69924,
+    "fingerprint": "15e13ed196213b08754fe0341c7262c37fca6c5024d843828f0ba5d8999355b6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 70067,
+    "fingerprint": "0966827249f40133e37ee27e407da4b03141f7320078e25eacf0728a3d6f9b71",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 70103,
+    "fingerprint": "a4d6713f7c679ab8da9e6a1bbc3a79a9537007937aa7c79c4577bd76ec90962a",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 70191,
+    "fingerprint": "1737601e1cc76d5742d8c96ac697a1519c5748c76b9b69dd00d10c8809b21769",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 70308,
+    "fingerprint": "733edc4a225713dc29e21397ce7af6c83bf1fb199d24dfe821600819c842ccdb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 70488,
+    "fingerprint": "88a9d139ec990dbab64ad144326445dcd1a0bad064d1ca8895c44332b25804f0",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 70837,
+    "fingerprint": "26edf6d7075749e19a5382681097bc0ac15a02d5ca999486c4564e45db9e49e6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71080,
+    "fingerprint": "b04c9ae000150310e1c1d945b64aba96c25f5eafbc02807cd769fae4bef128c8",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71333,
+    "fingerprint": "4e6610543c3929d239b97bf17953b58ed5d5bccbcebf8fd2f4257561aa197dde",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71600,
+    "fingerprint": "223d790bee3935924968d1324dbcad5f2ac5feb7736c0a667224d24eb5af3907",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71622,
+    "fingerprint": "d6001c5a2f61317f9de664c165227da513ce61b3c800abf938b3a36045d48b15",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71655,
+    "fingerprint": "3672792044f7a6ab1699ff60b703176117c1f199d9b9f09b7785ae2ca6f507c9",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71680,
+    "fingerprint": "c1d7fe689ead8ec37c2b5f97bc1121f8cc546647260b417f5fd62e1036b311a0",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 72530,
+    "fingerprint": "242df28fb85b46469eae238242edb35fa8596e7b5261722c51304090584acd2e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 72633,
+    "fingerprint": "7d21597784464c67e213574273dac1f75cbe62a555a520aaeed72cfe9ce63a12",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 72810,
+    "fingerprint": "786f415f81edffb573c454eb5237e1e40e650ab9f0985eb9b0de50bf25aa4c4d",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 72894,
+    "fingerprint": "b0d02a3130f5493f1598747445549d3458f10e3973c3dd6e2abe503887585b5b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 73434,
+    "fingerprint": "97a3bb83524902aed6815b1d405e3ca859af0cc1141c7dd75d8f60f6b9ade100",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 73488,
+    "fingerprint": "dfb52e2be3530e3a50b2adc83796d855b7a3cf93a038053625d50fbd1bdaa4b2",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 73970,
+    "fingerprint": "33d65cfb8f73d6f6378da80fee3b9e4362591ef3b926679a749718c297bedb91",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 74245,
+    "fingerprint": "dd0323862243200b2a2c6ba21ab939e10d9d5a2e205f74780d24738c6b034eb1",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 74410,
+    "fingerprint": "81bc9f39739eaa81299dd488aea8ee41469dce99330c2fa2947f5f83f401a501",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 74520,
+    "fingerprint": "3436c4fae8259eb053b1156ff890520fe9a06095f04268c7cc2d067565bfa253",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75296,
+    "fingerprint": "2670a3b32c628a2ebf60554207dcf89ff84a7afe90bb8bfcae7b6ef5d2dd7aad",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75759,
+    "fingerprint": "e11b352fe3a92502f27e2c312b9f428114dcfc76f91b9ad7879e4e2baecb722b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75777,
+    "fingerprint": "81fb16718b3a4d8286f4acc8a3d6d8c25dcbc9b61204b60198f1439b1e15da24",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75870,
+    "fingerprint": "7cd6e8d0ee2ed1b8bef359c2b07298dc6698971788c374772f58736d9c987367",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75871,
+    "fingerprint": "b32210c99b0be7fc52d14bdb100f960b3d85a2b6a74e1cebc05d498dac968607",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75874,
+    "fingerprint": "9776d43a05b44f93f260d09948c2e13a5260b75112a9af19e2d2d4d77b669bde",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76129,
+    "fingerprint": "662a5259aa90690281cfea6675ec2c12fe183045db97784cf39a88f3424dc6d5",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76245,
+    "fingerprint": "c7b541bfb0e481001a6560e9da8cdb7f9fccd0659da21da6a9179e10bec6dea6",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76260,
+    "fingerprint": "f44e325cc1c49c20ed7944649b03edfd9eee83eddfc21a8709f6e8fbe7f8c7cb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76491,
+    "fingerprint": "a6345691e1941649dbc386d250d2186e546807687c16cf281e6802d868f968bb",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76554,
+    "fingerprint": "ae5d8043f766c986630f9b6af15dfaf1d624ed5a75d1abadc00867fa599123e1",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76751,
+    "fingerprint": "0143856342961693bce90bf27c84bb54e6af6fe0bb5ae04b1caf080db861b86e",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76965,
+    "fingerprint": "5e80e3e43fd705a9d423dfa22881ef7f31ea13f839a9992c2560e15f39d5c03b",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76993,
+    "fingerprint": "badd8e7c457664cb63ffc613a479a3fffd3949c7c217eb88d22f8472e7646961",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 77068,
+    "fingerprint": "fb26376e04798a0e912eba61ce7b539f6cbd2e059a86e189234cce21e7dc711a",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 77142,
+    "fingerprint": "68542e90fcdf34b9b046d93590401463a68031ba795974c1fd4fa1031661bfca",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 77348,
+    "fingerprint": "35fd2c303f41d7ae613b74783bf685bd881e7b4271f8526b3de1041d1178abbc",
+    "decision": "LOAI",
+    "suggested_price": null
+  },
+  {
+    "row_id": 13,
+    "fingerprint": "9bf475b74d3f988e104bb7a44ebddab3f0e16659bd8de0d7b319bbe453440619",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 1192,
+    "fingerprint": "8600ea081afe9c4734699f1c430a1e78d621e133ba5c3b12871f7e8867dc3bcc",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 31458,
+    "fingerprint": "14a2cd183ed5d394957588a536e4fcd65e3a0fb24ec2d367df42add4d85ce1c1",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 45470,
+    "fingerprint": "e7e14feb7c79d45c5ec6c242fccf0b40b06b567cf5d99ef744016c0c8d7b8ea4",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 50569,
+    "fingerprint": "e5bf4c1ddd0ab4b3190d200ec71323b310435e476405053d155e3e39752c9f31",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 52876,
+    "fingerprint": "ed2cfb554f6c7c1f0011c0956f0a8240efc734180fb7f69f849bb51e0e3a7393",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 62144,
+    "fingerprint": "45159364072c1f5eab70b2f12b350aa56ab3c5e5b87ceac15039630947945514",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 63855,
+    "fingerprint": "552700dc3402b193203aeff38f829e3fd582238bb942283b907ec1c756f90448",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 66558,
+    "fingerprint": "0e4160d4c8c2285119f8c05575a82224724ab596dddf4a13ffabab074e9b7e47",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 68739,
+    "fingerprint": "33d814a8e3852bfbecc0e65dddada78094e3571cdf607f80474bc671d51f1752",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71017,
+    "fingerprint": "c6bc2ddfd51313818a1f58e805bc1615212f4df7fd202976caa37a237460b9c3",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 71909,
+    "fingerprint": "db24f148b541fc2f6722c2fa4635a47dfb333a1f0a5a9a55c5d51d2fff8b0c43",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 73126,
+    "fingerprint": "36cafb4fdfd4a92325fc56382f27888fa258a25bb9e316c8e9174c1570a8ae3a",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 76742,
+    "fingerprint": "31e092917b385bb0a67eaf39b1b882ecc20626e0e8ea0696d112beb134ec3309",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 77185,
+    "fingerprint": "9dd0a42d725576f36b1ccbdea4d016953a11aff2519eb7cfd491fdb99c9ddf74",
+    "decision": "KIEM_TRA",
+    "suggested_price": null
+  },
+  {
+    "row_id": 8,
+    "fingerprint": "8ca5e2690eb8f7546e83d7ce27124c120146a082ef7d29f8748ecadddf095da4",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 9,
+    "fingerprint": "03f4635b590607aeb273ac2aaea9856d0be61c20d3f1ad25607a0adea7431e0e",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 10,
+    "fingerprint": "8464f48ec9c1799280052b3a19e461aadeb3c9110a7293b05d02dedd42c7ab03",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 11,
+    "fingerprint": "8cee155dc639bb4bcefbbcb5d9fc2f1181b141ca691c73a5445c1da4eb768d11",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 12,
+    "fingerprint": "e456d179458a889dbdc3c887edbb28014d686d16a40d40146b5e4f137537f38c",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 14,
+    "fingerprint": "e922ca4b4c520814e30cd8baca0bf1be0e440d784050437208c98f49759929af",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 15,
+    "fingerprint": "20ec4c6d4ca09b1540227744f4bbf3d1b2c061bc98d827dfd5881a4d85a5ae0f",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 16,
+    "fingerprint": "e1304eba13cc9f7e712cd653f42fdeaee2a97c98cd82c5850aa1eea1148fdfda",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 19,
+    "fingerprint": "de6743c56ed1e25f436dd5a2c53959a1efe5757851c30dec83c79160a08e3289",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 20,
+    "fingerprint": "599800f924077c0b1070128ac3ea9268df26f1c01b28a5d81730deb3132ece7d",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 27,
+    "fingerprint": "80a1f7775d60181079f43be4d83c412e4c2dad901b129097639939a288f7da4d",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 34,
+    "fingerprint": "67dd9ac7699524bc5277acda815bcaf81711f707d2e32699585bf056bf4f2b3e",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 58,
+    "fingerprint": "752152bf0ea394b34be279671bdc11e74b8958a05b9d7a276301117ebc99bb10",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 75,
+    "fingerprint": "0985fc6f5b5d65fe96808471d28b842d7e1fafc7330def794c5b8f05b7040b3e",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 84,
+    "fingerprint": "470d57960b7e09a1694f8346a84c9f769eb163b5870a418cc4a7e71288ab3adc",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 89,
+    "fingerprint": "45415eb02f43b3a885c43ee557879d9accf7ffded60f963c8aa296804983a138",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 94,
+    "fingerprint": "0237f7eccf275f0c4ef013d5b855874d90ec4eef69264f0d21004a4942241d9a",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 108,
+    "fingerprint": "121e2ef084e12b6598631feb1bc275e6e26283e5ec32193f92cf2918afeaf1b7",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 111,
+    "fingerprint": "93653357ed632e661dde2b815d62ae0c3a25669902efcefd2faa51a5b2bf38ef",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 112,
+    "fingerprint": "791948716c8012014142ae6419e77097b0804ea7bab7b51c9f01bf073cbacc00",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 125,
+    "fingerprint": "2b5a7f2aaf69552cf26878cb009687e3d5136900e345b47156af9546e6c87c0c",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 165,
+    "fingerprint": "2865c9a082fb17729b296080bd9dae3d3f3feedfb44ecebe7f29cc2da729fa6c",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 190,
+    "fingerprint": "262027c8204f8ca05fe1a2c9327adda2e38b72c866da72ad180e22f595e9e899",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 203,
+    "fingerprint": "2b59046ebf7d9b8ce7c252f1fd6154273d11453ac7903d0a0504dd1f4d6c6c02",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 208,
+    "fingerprint": "78e6a867abfbbd8824eae2ed0fbf357504c5235894dea0dfba531f98b8717ee4",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 222,
+    "fingerprint": "1d4a824ff9bdda1f9ceafa9f4d8ff72e4eb95f0bacd92740cee498ea27c5d85a",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 258,
+    "fingerprint": "50accbfb5b6f31d440d84e01726f89a962abf2c265406e4c403ee3c05295131a",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 268,
+    "fingerprint": "b82ef13719e665f577c5f6c52a9462aaf0902d835479d66b8985856d76e58769",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 271,
+    "fingerprint": "7aa9398bd6edc6693607dc51ba07097597a8be82a968275ef11514ab13b8fe70",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 299,
+    "fingerprint": "33df00f200f90bd9fb7d67973d12b0ba96ce9a32aaa594d714488c1a479f934f",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 306,
+    "fingerprint": "cbfcf4161dedc373bf4b7d6eb9873fee43645ef808cc27cff211760a0303d834",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 364,
+    "fingerprint": "6ce96917670e7f5eb1a38185a66e998636e624728966b5ef505cd2fceebfa54a",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 387,
+    "fingerprint": "597afc4ac3e37b3a52aa0038b38876612ff23e090bafd9414cd15f4018eda2e4",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 388,
+    "fingerprint": "0ac7d6ca41dee76a46fd266030d529fc2065ad4fbad64e210d92b3c702af0977",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 416,
+    "fingerprint": "18bad699b892719eefcc532797c53b3e6c86f8de0f2fb643bf8b3ab01fca6dc9",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 426,
+    "fingerprint": "7b0172aeb024b542f192b5b05bc717da2399ebeb319009f065238883b8e59140",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 437,
+    "fingerprint": "dd5239c82776bc54285d73dbf3a6e97ec9152fdc86acb857f6c560cb801a498b",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 446,
+    "fingerprint": "37c21e5e671557077ba1028478b22e3cae52fb0955f4fb3de342b6fc90f647e9",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 448,
+    "fingerprint": "b2cee5319a3f045f6cf6f2bbdaccf5b685bc2309248c1ec9a729b6cb870b4858",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 452,
+    "fingerprint": "b3c275aae245c474ca69aa4a88872924b5a3170e85c124078b12931f5545f269",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 465,
+    "fingerprint": "ac985a5d38af0544c3c7c52bb2e2abfdd250adbc431dbf546e2247b1db8d22f4",
+    "decision": "NHA_O",
+    "suggested_price": null
+  },
+  {
+    "row_id": 20,
+    "fingerprint": "599800f924077c0b1070128ac3ea9268df26f1c01b28a5d81730deb3132ece7d",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 2050000000
+  },
+  {
+    "row_id": 201,
+    "fingerprint": "4ac36ce319890d9431ce63e00a4a1d628211cce4327f71b754e39d7fdd079763",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 27800000000
+  },
+  {
+    "row_id": 1972,
+    "fingerprint": "f64ec8c0ddd7007d74502b9885681ba1b003061c27c5f4e0e688e8a499f692b3",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 10000000000
+  },
+  {
+    "row_id": 11178,
+    "fingerprint": "07cf983d3d2cda6086f1e037e5000b9206bcce86fe3bc4106f3b0fde355a1b73",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 55000000000
+  },
+  {
+    "row_id": 11782,
+    "fingerprint": "e82e992a14c913f8af7a4b01bb97459ff0f1c34c1f8365539bf6139d1f4e5a55",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 9800000000
+  },
+  {
+    "row_id": 18938,
+    "fingerprint": "edee3692b9a780403b6bb351c45f01355d1e3b6784f3fa41b438390d69ea9e46",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 13900000000
+  },
+  {
+    "row_id": 25948,
+    "fingerprint": "00127bfe3bd0bde5a8c782dac1913410d4a974350ecffb1a237e375a5f18c366",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 20500000000
+  },
+  {
+    "row_id": 37952,
+    "fingerprint": "6fe30b20aa2fb8d9d09d59bf49c7e8c808e3fb361b3bb7b32790ed54b58c78df",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 20000000000
+  },
+  {
+    "row_id": 38158,
+    "fingerprint": "49a646cf125b8eb3545b0a23a1e13f1b8ea62a940f6b5dd9f8115b707416dc25",
+    "decision": "PRICE_REVIEW",
+    "suggested_price": 25000000000
+  }
+]

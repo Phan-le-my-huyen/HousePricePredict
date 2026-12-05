@@ -1,0 +1,54 @@
+Kích thước dữ liệu: (350075, 19)
+Số dòng trùng: 2
+
+GIÁ TRỊ THIẾU:
+name                       0
+description                0
+property_type_name         0
+province_name              0
+district_name           6120
+ward_name              50452
+street_name           141575
+project_name          260613
+price                  13055
+area                       0
+floor_count           288824
+frontage_width        160355
+house_depth           337973
+road_width            309457
+bedroom_count         173143
+bathroom_count        184590
+house_direction       236776
+balcony_direction     295071
+published_at               0
+
+LOẠI BẤT ĐỘNG SẢN:
+property_type_name
+Nhà                     165585
+Đất                      88770
+Căn hộ chung cư          64552
+Biệt thự/Nhà liền kề     25045
+Shophouse                 6123
+
+NHÀ TẠI TP.HCM:
+Số dòng: 77471
+
+THỐNG KÊ DIỆN TÍCH:
+count    7.747100e+04
+mean     1.390901e+02
+std      4.111114e+03
+min      4.000000e+00
+25%      5.500000e+01
+50%      7.500000e+01
+75%      1.160000e+02
+max      1.100000e+06
+
+THỐNG KÊ GIÁ:
+count    7.532500e+04
+mean     2.960569e+10
+std      6.856783e+11
+min      2.450000e+06
+25%      5.900000e+09
+50%      9.400000e+09
+75%      2.070000e+10
+max      1.150000e+14

@@ -32,10 +32,10 @@ https://huggingface.co/datasets/tinixai/vietnam-real-estates
 ## Tiến độ dự án
 
 - [x] Xây dựng quy trình thu thập và tiền xử lý dữ liệu.
-- [ ] Xây dựng mô hình Machine Learning.
-- [ ] Xây dựng cơ sở dữ liệu.
-- [ ] Xây dựng giao diện Streamlit.
-- [ ] Tích hợp và kiểm thử toàn bộ ứng dụng.
+- [x] Xây dựng mô hình Machine Learning.
+- [x] Xây dựng cơ sở dữ liệu.
+- [x] Xây dựng giao diện Streamlit.
+- [x] Tích hợp và kiểm thử toàn bộ ứng dụng.
 
 ## Hướng dẫn cài đặt và sử dụng
 

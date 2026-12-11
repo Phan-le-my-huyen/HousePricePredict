@@ -31,3 +31,6 @@ archive/
 ~$*.xlsx
 Thumbs.db
 Desktop.ini
+
+# SQLite database files (generated locally)
+database/*.db

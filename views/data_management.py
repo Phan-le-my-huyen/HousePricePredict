@@ -3,6 +3,10 @@ from pathlib import Path
 
 import streamlit as st
 import pandas as pd
+from database.database import (
+    add_property, get_houses, search_houses,
+    update_property, delete_property
+)
 
 
 # ==========================================
@@ -48,6 +52,63 @@ def load_data():
 # 2. GIAO DIỆN TRANG
 # ==========================================
 
+def render_crud():
+    """Thêm / tìm / sửa / xóa nhà trong SQLite."""
+    if "crud_message" in st.session_state:
+        st.success(st.session_state.pop("crud_message"))
+
+    districts = sorted({h["district"] for h in get_houses() if h["district"]})
+    picked = st.selectbox("Lọc theo quận/huyện", ["Tất cả"] + districts, key="crud_district")
+    houses = search_houses(district=None if picked == "Tất cả" else picked)
+
+    if houses:
+        st.dataframe(pd.DataFrame(houses), hide_index=True, use_container_width=True)
+    else:
+        st.info("Chưa có nhà nào. Hãy thêm mới bên dưới.")
+
+    by_id = {h["id"]: h for h in houses}
+    choice = st.selectbox(
+        "Chọn bản ghi", [0] + list(by_id),
+        format_func=lambda i: "Thêm mới" if i == 0 else f"Sửa / xóa ID {i}"
+    )
+    old = by_id.get(choice, {})
+
+    with st.form(f"crud_{choice}"):
+        district = st.text_input("Quận / Huyện", old.get("district") or "")
+        area = st.number_input("Diện tích (m²)", 1.0, 100000.0, float(old.get("area") or 50))
+        price = st.number_input("Giá (tỷ đồng)", 0.0, 100000.0, float(old.get("price") or 0) / 1e9)
+        bedrooms = st.number_input("Phòng ngủ (0 = không rõ)", 0, 100, int(old.get("bedrooms") or 0))
+        bathrooms = st.number_input("Phòng tắm (0 = không rõ)", 0, 100, int(old.get("bathrooms") or 0))
+        floors = st.number_input("Số tầng", 1, 100, int(old.get("floors") or 1))
+        confirm = st.checkbox("Xác nhận xóa") if choice else False
+        save = st.form_submit_button("Lưu")
+        remove = st.form_submit_button("Xóa") if choice else False
+
+    if save:
+        if not district.strip() or price <= 0:
+            st.error("Vui lòng nhập quận/huyện và giá lớn hơn 0.")
+            return
+        data = {
+            "area": area, "province": old.get("province") or "TP. Hồ Chí Minh",
+            "district": district.strip(), "house_type": old.get("house_type") or "Nhà",
+            "bedrooms": bedrooms or None, "bathrooms": bathrooms or None,
+            "floors": floors, "price": price * 1e9
+        }
+        if choice:
+            update_property(choice, data)
+        else:
+            add_property(data)
+        st.session_state["crud_message"] = "Đã lưu."
+        st.rerun()
+
+    if remove:
+        if not confirm:
+            st.warning("Hãy tích 'Xác nhận xóa' trước khi xóa.")
+            return
+        delete_property(choice)
+        st.session_state["crud_message"] = "Đã xóa."
+        st.rerun()
+
 def render():
 
     st.markdown("""
@@ -91,6 +152,13 @@ def render():
         unsafe_allow_html=True
     )
 
+    mode = st.radio(
+        "Chế độ", ["Tra cứu dữ liệu", "Thêm / Sửa / Xóa"], horizontal=True
+    )
+    if mode == "Thêm / Sửa / Xóa":
+        render_crud()
+        return
+    
     # ======================================
     # 3. ĐỌC FILE DỮ LIỆU
     # ======================================

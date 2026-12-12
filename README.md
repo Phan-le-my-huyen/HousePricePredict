@@ -141,9 +141,7 @@ flowchart TD
     H --> I[Người dùng]
 ```
 
-Sơ đồ mô tả kiến trúc mục tiêu của hệ thống,
-bao gồm các thành phần đang được tích hợp.
-
+Sơ đồ mô tả kiến trúc của hệ thống.
 ## 8. Mô hình Machine Learning
 
 Nhóm thực hiện thử nghiệm các thuật toán hồi quy:
@@ -194,9 +192,8 @@ Báo cáo đánh giá:
 - Hiển thị danh sách dữ liệu nhà ở.
 - Tìm kiếm và lọc theo các tiêu chí.
 - Xuất dữ liệu CSV.
-- Thêm, sửa và xóa dữ liệu thông qua SQLite
-  (đang phát triển và tích hợp).
-
+- Thêm, sửa và xóa dữ liệu thông qua SQLite.
+  
 ### Phân tích dữ liệu
 
 - Thống kê giá bán và diện tích.
@@ -207,14 +204,13 @@ Báo cáo đánh giá:
 
 - Nhập các thông tin của bất động sản.
 - Kiểm tra dữ liệu đầu vào.
-- Sử dụng mô hình Machine Learning để dự đoán giá
-  (đang tích hợp với giao diện).
-
+- Sử dụng mô hình Machine Learning để dự đoán giá.
+  
 ### Lịch sử dự đoán
 
 - Hiển thị thông tin lịch sử dự đoán.
-- Lưu trữ lâu dài bằng SQLite
-  (đang phát triển và tích hợp).
+- Lưu trữ lâu dài bằng SQLite.
+  
 
 ## 10. Cấu trúc thư mục hiện tại
 
@@ -244,11 +240,20 @@ HousePricePredict/
 |   |-- pipeline_components.py
 |   |-- saved_model.joblib
 |
+|-- database/
+|   |-- database.py
+|   |-- schema.sql
+|   |-- price_prediction.db
+|
 |-- views/
 |   |-- data_analysis.py
 |   |-- data_management.py
 |   |-- price_prediction.py
 |   |-- prediction_history.py
+|
+|-- test/
+|   |-- test_database.py
+|   |-- test_prediction.py
 |
 |-- reports/
 |   |-- data_dictionary.csv
@@ -263,17 +268,15 @@ HousePricePredict/
 |-- README.md
 |-- README_MEMBER1.md
 |-- requirements_member1.txt
+|-- requirements.txt
 |-- .gitignore
 ```
-
-Thư mục và mã nguồn cơ sở dữ liệu sẽ được bổ sung
-khi hoàn thành phần tích hợp SQLite.
 
 ## 11. Hướng dẫn cài đặt và chạy ứng dụng
 
 ### 11.1. Yêu cầu môi trường
 
-- Python.
+- Python 3.12.
 - Git.
 - Visual Studio Code hoặc IDE tương đương.
 - Trình duyệt web.
@@ -290,58 +293,29 @@ git clone https://github.com/Phan-le-my-huyen/HousePricePredict.git
 cd HousePricePredict
 ```
 
-### 11.3. Tạo môi trường ảo
+### 11.3. Cài đặt và chạy (Python 3.12)
 
 ```powershell
-py -m venv .venv
+py -3.12 -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run app.py
 ```
-
-### 11.4. Cài đặt thư viện
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements_member1.txt
-```
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install scikit-learn joblib streamlit matplotlib seaborn plotly
-```
-
-Các lệnh trên phục vụ chạy thử phiên bản hiện tại.
-
-Cần kiểm tra tính tương thích của Scikit-learn với mô hình
-đã lưu. Nhóm sẽ thống nhất phiên bản thư viện và bổ sung
-file requirements.txt chung trước khi phát hành bản cuối.
-
-### 11.5. Chạy ứng dụng
-
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py
-```
-
-Truy cập địa chỉ hiển thị trong Terminal, mặc định:
-
-http://localhost:8501
-
-Nếu Streamlit yêu cầu nhập email trong lần chạy đầu tiên,
-có thể để trống và nhấn Enter.
-
-Không cần tải dữ liệu Parquet hoặc huấn luyện lại mô hình
-nếu chỉ sử dụng dữ liệu sạch và mô hình đã được bàn giao.
 
 ## 12. Kiểm thử
+
+### Kiểm thử chức năng dự đoán
+
+```powershell
+python test/test_prediction.py
+```
+
+Kết quả: 2/2 bài kiểm thử thành công.
 
 ### Kiểm thử tiền xử lý dữ liệu
 
 ```powershell
-.\.venv\Scripts\python.exe preprocessing/test_member1.py
-```
-
-Kết quả đã ghi nhận:
-
-```text
-Ran 6 tests
-
-OK
+python preprocessing/test_member1.py
 ```
 
 Tổng số bài kiểm thử thành công: 6/6.
@@ -364,8 +338,6 @@ Kết quả đã ghi nhận:
 Preprocessed: 75325; final: 45145; held: 30180
 ```
 
-Kiểm thử mô hình, cơ sở dữ liệu, giao diện và tích hợp
-toàn hệ thống sẽ được cập nhật theo phiên bản cuối cùng.
 
 ## 13. Tiến độ thực hiện
 
@@ -378,9 +350,9 @@ toàn hệ thống sẽ được cập nhật theo phiên bản cuối cùng.
 - [x] Xây dựng giao diện Streamlit.
 - [x] Xây dựng chức năng phân tích và trực quan hóa.
 - [ ] Hoàn thiện phương pháp đánh giá mô hình.
-- [ ] Hoàn thiện cơ sở dữ liệu SQLite và CRUD.
-- [ ] Tích hợp mô hình Machine Learning vào giao diện.
-- [ ] Tích hợp cơ sở dữ liệu và lịch sử dự đoán.
+- [x] Hoàn thiện cơ sở dữ liệu SQLite và CRUD.
+- [x] Tích hợp mô hình Machine Learning vào giao diện.
+- [x] Tích hợp cơ sở dữ liệu và lịch sử dự đoán.
 - [ ] Kiểm thử toàn bộ ứng dụng.
 - [ ] Hoàn thiện báo cáo và slide thuyết trình.
 

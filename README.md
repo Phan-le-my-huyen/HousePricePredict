@@ -11,7 +11,7 @@
 
 ---
 
-## Mục lục
+## Danh sách mục lục 
 
 1. [Giới thiệu đề tài](#1-giới-thiệu-đề-tài)
 2. [Thông tin đồ án](#2-thông-tin-đồ-án)

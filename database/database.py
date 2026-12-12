@@ -27,6 +27,12 @@ def init_db():
         with open(schema_path, "r", encoding="utf-8") as file:
             conn.executescript(file.read())
 
+        # Bổ sung cột cho database cũ (không mất dữ liệu)
+        existing = {r["name"] for r in conn.execute("PRAGMA table_info(prediction_history)")}
+        for column, kind in (("ward", "TEXT"), ("street", "TEXT"), ("frontage_width", "REAL")):
+            if column not in existing:
+                conn.execute(f"ALTER TABLE prediction_history ADD COLUMN {column} {kind}")
+
     print("Database đã được khởi tạo thành công!")
 
 def add_property(data):
@@ -157,9 +163,10 @@ def save_prediction(input_data, predicted_price, model_name):
         INSERT INTO prediction_history (
             house_id, area, province, district,
             house_type, bedrooms, bathrooms,
-            floors, predicted_price, model_name
+            floors, predicted_price, model_name,
+            ward, street, frontage_width
         )
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     """
 
     values = (
@@ -172,7 +179,10 @@ def save_prediction(input_data, predicted_price, model_name):
         input_data.get("bathrooms"),
         input_data.get("floors"),
         predicted_price,
-        model_name
+        model_name,
+        input_data.get("ward"),
+        input_data.get("street"),
+        input_data.get("frontage_width")
     )
 
     with get_connection() as conn:

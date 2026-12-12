@@ -7,6 +7,8 @@ import pandas as pd
 import plotly.express as px
 from pathlib import Path
 
+from database.database import init_db
+
 # =====================================================
 # 1. CAU HINH UNG DUNG
 # =====================================================
@@ -218,6 +220,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
 </style>
 """, unsafe_allow_html=True)
 
+init_db()
 
 # =====================================================
 # 3. DOC DU LIEU
@@ -320,10 +323,6 @@ with st.sidebar:
         unsafe_allow_html=True
     )
 
-    # Khong tao st.success/st.info hay khung trang thai o cuoi Sidebar.
-    # Muc thong tin he thong la noi dung cuoi cung cua Sidebar.
-
-
 # =====================================================
 # 5. KIEM TRA DU LIEU
 # =====================================================
@@ -372,48 +371,6 @@ elif selected_page == "Lịch sử dự đoán":
     render_prediction_history()
 
     st.stop()
-
-
-if selected_page != "Tổng quan":
-    st.markdown(
-        '<div class="main-heading">HOUSE PRICE PREDICT</div>',
-        unsafe_allow_html=True
-    )
-
-    st.info(
-        f"Trang {selected_page} đang được xây dựng. "
-        "Các chức năng sẽ được tích hợp ở giai đoạn tiếp theo."
-    )
-
-    if selected_page == "Quản lý dữ liệu":
-        st.subheader("Xem trước dữ liệu nhà ở")
-        st.dataframe(df.head(100), use_container_width=True)
-
-    elif selected_page == "Phân tích dữ liệu":
-        st.subheader("Thông tin bộ dữ liệu")
-        st.write(f"Tổng số bản ghi: {len(df):,}")
-        st.write(f"Số thuộc tính: {len(df.columns)}")
-        st.dataframe(
-            df.describe(include="all").T,
-            use_container_width=True
-        )
-
-    elif selected_page == "Dự đoán giá nhà":
-        st.subheader("Dự đoán giá nhà")
-        st.write(
-            "Khu vực này sẽ được kết nối với mô hình Machine Learning "
-            "sau khi hoàn thành phần tích hợp mô hình."
-        )
-
-    elif selected_page == "Lịch sử dự đoán":
-        st.subheader("Lịch sử dự đoán")
-        st.write(
-            "Lịch sử dự đoán sẽ được hiển thị tại đây "
-            "sau khi chức năng dự đoán được tích hợp."
-        )
-
-    st.stop()
-
 
 # =====================================================
 # 7. TINH TOAN CAC CHI SO
@@ -687,45 +644,20 @@ with chart2:
 # =====================================================
 # 11. KHUNG THONG TIN CUOI TRANG
 # =====================================================
-
 st.markdown(
     """
-    <div style="
-        background: linear-gradient(100deg, #E6F3EF, #F0F7F6);
-        padding: 20px 24px;
-        border-radius: 12px;
-        margin-top: 20px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 15px;
-    ">
+    <div style="background:#E9F4F1; padding:20px 24px; border-radius:12px;
+                margin-top:20px; display:flex; justify-content:space-between;
+                align-items:center; flex-wrap:wrap; gap:15px;">
         <div>
-            <div style="
-                font-size: 16px;
-                font-weight: 700;
-                color: #24534D;
-                margin-bottom: 7px;
-            ">
+            <div style="font-size:16px; font-weight:700; color:#24534D;">
                 Hiểu dữ liệu. Định giá tự tin hơn.
             </div>
-
-            <div style="
-                font-size: 12px;
-                color: #819391;
-            ">
-                Hệ thống dự đoán giá nhà ứng dụng
-                Python và Machine Learning.
+            <div style="font-size:12px; color:#819391;">
+                Hệ thống dự đoán giá nhà ứng dụng Python và Machine Learning.
             </div>
         </div>
-
-        <div style="
-            text-align: right;
-            font-size: 11px;
-            color: #819391;
-            line-height: 1.8;
-        ">
+        <div style="text-align:right; font-size:11px; color:#819391;">
             <b>THÔNG TIN HỆ THỐNG</b><br>
             Python &nbsp; | &nbsp; Machine Learning
         </div>
@@ -733,7 +665,6 @@ st.markdown(
     """,
     unsafe_allow_html=True
 )
-
 
 # =====================================================
 # 12. FOOTER

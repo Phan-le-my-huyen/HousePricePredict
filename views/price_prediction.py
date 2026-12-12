@@ -5,6 +5,9 @@ import datetime
 import streamlit as st
 import pandas as pd
 
+from database.database import save_prediction
+from machine_learning.predict import predict_price, get_model_name
+
 # ==========================================
 # 1. CẤU HÌNH VÀ ĐỌC DỮ LIỆU
 # ==========================================
@@ -159,102 +162,36 @@ def render_price_prediction():
     # ======================================
     # 3. FORM NHẬP THÔNG TIN
     # ======================================
-
     st.markdown(
         '<div class="section-heading">Thông tin bất động sản</div>',
         unsafe_allow_html=True
     )
 
-    st.caption(
-        "Vui lòng cung cấp thông tin căn nhà cần dự đoán."
-    )
+    district = st.selectbox("Quận / Huyện", districts)
+    wards = []
+    if not df.empty:
+        wards = sorted(df.loc[df["district"] == district, "ward"].dropna().astype(str).unique())
 
     with st.form("house_prediction_form"):
-
-        # Vị trí
-
         st.markdown("**1. Vị trí bất động sản**")
-
         col1, col2 = st.columns(2)
-
         with col1:
-            province = st.selectbox(
-                "Tỉnh / Thành phố",
-                provinces
-            )
-
-            district = st.selectbox(
-                "Quận / Huyện",
-                districts
-            )
-
+            province = st.selectbox("Tỉnh / Thành phố", provinces)
         with col2:
-            ward = st.text_input(
-                "Phường / Xã",
-                placeholder="Ví dụ: Phường 5"
-            )
-
-            street = st.text_input(
-                "Tên đường",
-                placeholder="Ví dụ: Nguyễn Trãi"
-            )
+            ward = st.selectbox("Phường / Xã", wards or ["NO INFO"])
+            street = st.text_input("Tên đường", placeholder="Ví dụ: Nguyễn Trãi")
 
         st.divider()
-
-        # Đặc điểm căn nhà
-
         st.markdown("**2. Đặc điểm căn nhà**")
-
         col3, col4 = st.columns(2)
-
         with col3:
-            house_type = st.selectbox(
-                "Loại bất động sản",
-                house_types
-            )
-
-            area = st.number_input(
-                "Diện tích (m²)",
-                min_value=1.0,
-                max_value=1000.0,
-                value=80.0,
-                step=1.0
-            )
-
-            frontage_width = st.number_input(
-                "Chiều rộng mặt tiền (m)",
-                min_value=0.0,
-                max_value=100.0,
-                value=4.0,
-                step=0.5
-            )
-
+            house_type = st.selectbox("Loại bất động sản", house_types)
+            area = st.number_input("Diện tích (m²)", 1.0, 1000.0, 80.0, 1.0)
+            frontage_width = st.number_input("Chiều rộng mặt tiền (m)", 0.0, 100.0, 4.0, 0.5)
         with col4:
-            bedrooms = st.number_input(
-                "Số phòng ngủ",
-                min_value=0,
-                max_value=30,
-                value=3,
-                step=1
-            )
-
-            bathrooms = st.number_input(
-                "Số phòng tắm",
-                min_value=0,
-                max_value=30,
-                value=2,
-                step=1
-            )
-
-            floors = st.number_input(
-                "Số tầng",
-                min_value=1,
-                max_value=30,
-                value=2,
-                step=1
-            )
-
-        st.divider()
+            bedrooms = st.number_input("Số phòng ngủ", 0, 30, 3)
+            bathrooms = st.number_input("Số phòng tắm", 0, 30, 2)
+            floors = st.number_input("Số tầng", 1, 30, 2)
 
         submitted = st.form_submit_button(
             "DỰ ĐOÁN GIÁ NHÀ",
@@ -262,32 +199,44 @@ def render_price_prediction():
             type="primary"
         )
 
+
     # ======================================
     # 4. XỬ LÝ THÔNG TIN ĐẦU VÀO
     # ======================================
-
     if submitted:
+        st.session_state.pop("prediction_result", None)
+        house_info = {
+            "province": province,
+            "district": district,
+            "ward": ward,
+            "house_type": house_type,
+            "street": street.strip(),
+            "area": area,
+            "bedrooms": bedrooms or None,
+            "bathrooms": bathrooms or None,
+            "floors": floors,
+            "frontage_width": frontage_width or None
+        }
 
-        if not ward.strip() or not street.strip():
-            st.warning(
-                "Vui lòng nhập đầy đủ phường/xã và tên đường."
-            )
-
+        try:
+            with st.spinner("Đang dự đoán..."):
+                price = predict_price(house_info)
+                model_name = get_model_name()
+        except Exception as error:
+            st.error(f"Không thể dự đoán: {error}")
         else:
-            house_info = {
-                "province": province,
-                "district": district,
-                "ward": ward.strip(),
-                "house_type": house_type,
-                "street": street.strip(),
-                "area": area,
-                "bedrooms": bedrooms,
-                "bathrooms": bathrooms,
-                "floors": floors,
-                "frontage_width": frontage_width
-            }
+            st.session_state["prediction_result"] = (price, model_name)
+            try:
+                save_prediction(house_info, price, model_name)
+                st.success("Đã lưu vào lịch sử dự đoán.")
+            except Exception as error:
+                st.warning(f"Chưa lưu được lịch sử: {error}")
 
-            st.session_state["house_prediction_input"] = house_info
+    if "prediction_result" in st.session_state:
+        price, model_name = st.session_state["prediction_result"]
+        st.metric("Giá ước tính tham khảo", f"{price / 1e9:,.2f} tỷ đồng")
+        st.caption(f"{price:,.0f} VND · Mô hình: {model_name}")
+        st.warning("Giá chỉ mang tính tham khảo, không thay thế thẩm định giá.")
 
     # ======================================
     # 5. HIỂN THỊ THÔNG TIN ĐÃ NHẬP
@@ -348,16 +297,4 @@ def render_price_prediction():
 
        
 
-# Sau khi tích hợp mô hình:
-#
-# predicted_price = model.predict(input_data)
-#
-# save_prediction_history(
-#     house_info,
-#     predicted_price
-# )
-#
-# st.success(
-#     f"Giá nhà dự đoán: {predicted_price:,.0f} VNĐ"
-# )
-        
+  

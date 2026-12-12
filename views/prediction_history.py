@@ -1,6 +1,7 @@
 
 import streamlit as st
 import pandas as pd
+from database.database import get_prediction_history
 
 
 def render_prediction_history():
@@ -41,11 +42,18 @@ def render_prediction_history():
         unsafe_allow_html=True
     )
 
-    # Khởi tạo lịch sử tạm thời
-    if "prediction_history" not in st.session_state:
-        st.session_state["prediction_history"] = []
+        # Đọc lịch sử từ SQLite
+    try:
+        history = get_prediction_history()
+    except Exception as error:
+        st.error(f"Không đọc được lịch sử: {error}")
+        return
 
-    history = st.session_state["prediction_history"]
+    # SQLite lưu giờ UTC, đổi sang giờ Việt Nam
+    for row in history:
+        row["created_at"] = (
+            pd.to_datetime(row["created_at"]) + pd.Timedelta(hours=7)
+        ).strftime("%d/%m/%Y %H:%M:%S")
 
     # Thống kê
     st.subheader("Thống kê lịch sử")

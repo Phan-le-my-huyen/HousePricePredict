@@ -1,36 +1,40 @@
 
-from pathlib import Path
-
 import streamlit as st
 import pandas as pd
 import plotly.express as px
 
+from database.database import get_houses, HOUSE_COLUMNS
+
 
 # ==========================================
-# 1. CẤU HÌNH VÀ ĐỌC DỮ LIỆU
+# 1. CẤU HÌNH VÀ ĐỌC DỮ LIỆU TỪ SQLITE
 # ==========================================
 
-BASE_DIR = Path(__file__).resolve().parents[1]
-DATA_PATH = BASE_DIR / "data" / "processed" / "cleaned_data.csv"
-
-
-@st.cache_data
 def load_data():
-    if not DATA_PATH.exists():
-        raise FileNotFoundError(f"Không tìm thấy dữ liệu: {DATA_PATH}")
+    rows = get_houses()
 
-    df = pd.read_csv(DATA_PATH)
+    df = pd.DataFrame(
+        rows,
+        columns=HOUSE_COLUMNS
+    )
 
     numeric_columns = [
-        "price", "area", "bedrooms",
-        "bathrooms", "floors", "frontage_width"
+        "price",
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "floors",
+        "frontage_width"
     ]
 
     for col in numeric_columns:
-        if col in df.columns:
-            df[col] = pd.to_numeric(df[col], errors="coerce")
+        df[col] = pd.to_numeric(
+            df[col],
+            errors="coerce"
+        )
 
     return df
+
 
 
 # ==========================================
@@ -105,6 +109,13 @@ def render_data_analysis():
     if df.empty:
         st.warning("Không có dữ liệu hợp lệ để phân tích.")
         return
+    df["district"] = df["district"].fillna(
+        "Chưa có thông tin"
+    )
+
+    df["house_type"] = df["house_type"].fillna(
+        "Chưa có thông tin"
+    )
 
     # ======================================
     # 4. BỘ LỌC
@@ -148,6 +159,7 @@ def render_data_analysis():
         return
 
     st.caption(
+        f"Nguồn dữ liệu: SQLite | "
         f"Đang phân tích {len(filtered_df):,} bản ghi."
     )
 

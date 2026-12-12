@@ -1,93 +1,161 @@
-# HousePricePredict
+
+# 🏡 HousePricePredict
+
+**Ứng dụng dự đoán giá nhà tại Thành phố Hồ Chí Minh sử dụng Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Random_Forest-168B73)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57)
+![Purpose](https://img.shields.io/badge/Purpose-Education-blue)
+
+---
+
+## Mục lục
+
+1. [Giới thiệu đề tài](#1-giới-thiệu-đề-tài)
+2. [Thông tin đồ án](#2-thông-tin-đồ-án)
+3. [Thành viên và phân công](#3-thành-viên-và-phân-công)
+4. [Mục tiêu và phạm vi](#4-mục-tiêu-và-phạm-vi)
+5. [Công nghệ sử dụng](#5-công-nghệ-sử-dụng)
+6. [Nguồn dữ liệu và tiền xử lý](#6-nguồn-dữ-liệu-và-tiền-xử-lý)
+7. [Kiến trúc hệ thống](#7-kiến-trúc-hệ-thống)
+8. [Mô hình Machine Learning](#8-mô-hình-machine-learning)
+9. [Cơ sở dữ liệu](#9-cơ-sở-dữ-liệu)
+10. [Chức năng ứng dụng](#10-chức-năng-ứng-dụng)
+11. [Cấu trúc thư mục](#11-cấu-trúc-thư-mục)
+12. [Hướng dẫn cài đặt](#12-hướng-dẫn-cài-đặt)
+13. [Kiểm thử hệ thống](#13-kiểm-thử-hệ-thống)
+14. [Tái tạo dữ liệu và mô hình](#14-tái-tạo-dữ-liệu-và-mô-hình)
+15. [Hạn chế và hướng phát triển](#15-hạn-chế-và-hướng-phát-triển)
+16. [Tài liệu dự án](#16-tài-liệu-dự-án)
+17. [Tài liệu tham khảo](#17-tài-liệu-tham-khảo)
+18. [Điều khoản sử dụng](#18-điều-khoản-sử-dụng)
+
+---
 
 ## 1. Giới thiệu đề tài
 
-**Ứng dụng dự đoán giá nhà sử dụng Machine Learning**
+HousePricePredict là ứng dụng được xây dựng bằng Python,
+kết hợp tiền xử lý dữ liệu, phân tích dữ liệu,
+Machine Learning, cơ sở dữ liệu SQLite và giao diện Streamlit.
 
-HousePricePredict là ứng dụng được xây dựng bằng Python, kết hợp tiền xử lý dữ liệu, phân tích và trực quan hóa, Machine Learning, cơ sở dữ liệu SQLite và giao diện Streamlit.
+Ứng dụng hỗ trợ người dùng:
 
-Ứng dụng hướng đến hỗ trợ người dùng quản lý, tra cứu, phân tích dữ liệu bất động sản và tham khảo giá rao bán nhà dựa trên các đặc điểm của bất động sản tại Thành phố Hồ Chí Minh.
+- Tra cứu thông tin bất động sản.
+- Quản lý dữ liệu nhà ở.
+- Phân tích và trực quan hóa dữ liệu.
+- Ước tính giá rao bán nhà dựa trên các đặc điểm đầu vào.
+- Lưu trữ và tra cứu lịch sử dự đoán.
 
-Đây là sản phẩm đồ án cuối kỳ môn lập trình Python, phục vụ mục đích học tập và nghiên cứu.
+Dự án được thực hiện trong khuôn khổ đồ án cuối kỳ
+môn Lập trình Python, phục vụ mục đích học tập
+và nghiên cứu.
 
 ## 2. Thông tin đồ án
 
-- Trường: Đại học Sư phạm Thành phố Hồ Chí Minh.
-- Khoa: Công nghệ thông tin.
-- Mã lớp học phần: 2611COMP180402.
-- Nhóm thực hiện: PYTHON.
-- Giảng viên hướng dẫn: ThS. Lương Trần Hy Hiến.
+| Nội dung | Thông tin |
+|---|---|
+| Trường | Đại học Sư phạm Thành phố Hồ Chí Minh |
+| Khoa | Công nghệ thông tin |
+| Mã lớp học phần | 2611COMP180402 |
+| Nhóm thực hiện | PYTHON |
+| Giảng viên hướng dẫn | ThS. Lương Trần Hy Hiến |
+| Đề tài | Ứng dụng dự đoán giá nhà sử dụng Machine Learning |
 
-## 3. Thành viên và phân công nhiệm vụ
+## 3. Thành viên và phân công
 
-| Thành viên | Vai trò | Nhiệm vụ |
-|---|---|---|
-| Phan Lê Mỹ Huyền | TV1 – Data Processing | Thu thập, khảo sát, tiền xử lý và làm sạch dữ liệu |
-| Nguyễn Kim Thùy Hương | TV2 – Machine Learning | Xây dựng, huấn luyện và đánh giá mô hình dự đoán |
-| Nguyễn Thị Anh Thu | TV3 – Database | Thiết kế SQLite, CRUD, tìm kiếm và lưu trữ lịch sử |
-| Lê Thị Thanh Ngân | TV4 – UI & Integration | Xây dựng giao diện Streamlit, trực quan hóa và tích hợp hệ thống |
+| STT | Thành viên | Vai trò | Nhiệm vụ chính |
+|---|---|---|---|
+| 1 | Phan Lê Mỹ Huyền | Data Processing | Thu thập, khảo sát, tiền xử lý và làm sạch dữ liệu |
+| 2 | Nguyễn Kim Thùy Hương | Machine Learning | Xây dựng, huấn luyện và đánh giá mô hình |
+| 3 | Nguyễn Thị Anh Thu | Database | Thiết kế SQLite, CRUD và lưu trữ lịch sử |
+| 4 | Lê Thị Thanh Ngân | UI & Integration | Xây dựng giao diện, trực quan hóa và tích hợp hệ thống |
+
+Các thành viên phối hợp thực hiện tích hợp, kiểm thử,
+rà soát mã nguồn và hoàn thiện sản phẩm chung.
 
 ## 4. Mục tiêu và phạm vi
 
 ### 4.1. Mục tiêu
 
 - Xây dựng quy trình xử lý dữ liệu bất động sản thực tế.
-- Phân tích và trực quan hóa dữ liệu nhà ở.
-- Huấn luyện và đánh giá các mô hình Machine Learning.
-- Dự đoán giá nhà dựa trên thông tin đầu vào.
+- Khảo sát, phân loại và làm sạch dữ liệu.
+- Phân tích các đặc điểm của dữ liệu nhà ở.
+- Thử nghiệm và so sánh các thuật toán hồi quy.
+- Xây dựng mô hình dự đoán giá rao bán nhà.
 - Quản lý dữ liệu bằng SQLite.
 - Hỗ trợ thêm, sửa, xóa, tìm kiếm và lọc dữ liệu.
-- Lưu trữ và tra cứu lịch sử dự đoán.
-- Xây dựng ứng dụng có giao diện trực quan, dễ sử dụng.
+- Lưu trữ lịch sử dự đoán.
+- Xây dựng giao diện trực quan, dễ sử dụng.
 
 ### 4.2. Phạm vi
 
-- Khu vực: Thành phố Hồ Chí Minh theo địa danh của nguồn dữ liệu.
+- Khu vực: Thành phố Hồ Chí Minh theo địa danh
+  trong nguồn dữ liệu.
 - Đối tượng: Nhà ở, ưu tiên nhà riêng và nhà phố.
-- Giá bán: Việt Nam đồng (VND).
-- Diện tích: Mét vuông (m²).
+- Đơn vị giá: Việt Nam đồng (VND).
+- Đơn vị diện tích: Mét vuông (m²).
 
-Không tập trung vào đất nền, căn hộ chung cư, căn hộ dịch vụ,
-nhà xưởng, bất động sản thương mại chuyên dụng và tin chỉ cho thuê.
+Dự án không tập trung vào đất nền, căn hộ chung cư,
+căn hộ dịch vụ, nhà xưởng, bất động sản thương mại
+chuyên dụng và các tin chỉ cho thuê.
 
-Giá dự đoán là giá rao bán tham khảo, không phải giá giao dịch
-thực tế hoặc kết quả thẩm định giá chuyên nghiệp.
+Giá được sử dụng trong dự án là giá rao bán,
+không phải giá giao dịch thực tế.
 
 ## 5. Công nghệ sử dụng
 
 | Công nghệ | Mục đích |
 |---|---|
-| Python | Ngôn ngữ lập trình chính |
+| Python 3.12 | Ngôn ngữ lập trình chính |
 | Pandas | Xử lý và phân tích dữ liệu |
-| NumPy | Xử lý dữ liệu số |
+| NumPy | Tính toán và xử lý dữ liệu số |
 | PyArrow | Đọc dữ liệu Parquet |
-| Scikit-learn | Xây dựng và đánh giá mô hình Machine Learning |
+| Scikit-learn 1.6.1 | Huấn luyện và đánh giá mô hình |
 | Joblib | Lưu trữ và tải mô hình |
-| SQLite | Lưu trữ và quản lý dữ liệu theo thiết kế hệ thống |
+| SQLite | Quản lý dữ liệu và lịch sử dự đoán |
 | Streamlit | Xây dựng giao diện ứng dụng |
-| Matplotlib | Trực quan hóa dữ liệu |
-| Seaborn | Biểu đồ thống kê |
-| Plotly | Biểu đồ tương tác |
+| Plotly | Trực quan hóa dữ liệu tương tác |
+| HTML/CSS | Tùy chỉnh giao diện |
 | Unittest | Kiểm thử mã nguồn |
-| Git và GitHub | Quản lý phiên bản và phát triển nhóm |
+| Git/GitHub | Quản lý phiên bản và làm việc nhóm |
 
-## 6. Nguồn dữ liệu
+## 6. Nguồn dữ liệu và tiền xử lý
+
+### 6.1. Nguồn dữ liệu
 
 - Tên bộ dữ liệu: Vietnam Real Estates.
 - Đơn vị cung cấp: TiniX AI.
 - Nền tảng: Hugging Face.
-- Giấy phép được công bố: CC BY-NC 4.0.
 - Định dạng dữ liệu gốc: Parquet.
+- Giấy phép được công bố: CC BY-NC 4.0.
+- Ngày kiểm tra thông tin giấy phép: 05/12/2026.
 
 Nguồn dữ liệu:
 
 https://huggingface.co/datasets/tinixai/vietnam-real-estates
 
-Nhóm sử dụng một phần của bộ dữ liệu được công bố.
-Dữ liệu gốc được lưu riêng để phục vụ việc đối chiếu
-và tái thực hiện quy trình tiền xử lý.
+Nhóm sử dụng một phần của bộ dữ liệu được công bố
+để thực hiện đề tài.
 
-### 6.1. Kết quả tiền xử lý dữ liệu V2
+Dữ liệu gốc được lưu riêng, không ghi đè trong
+quá trình tiền xử lý.
+
+### 6.2. Quy trình tiền xử lý
+
+Quy trình xử lý dữ liệu bao gồm:
+
+1. Khảo sát cấu trúc và đặc điểm dữ liệu gốc.
+2. Lọc dữ liệu theo khu vực và phạm vi đề tài.
+3. Chuẩn hóa giá và diện tích.
+4. Kiểm tra các giá trị không hợp lệ.
+5. Phân loại dữ liệu nhà ở.
+6. Rà soát các trường hợp bất thường.
+7. Xử lý dữ liệu trùng lặp.
+8. Xuất dữ liệu sạch và báo cáo chất lượng.
+
+### 6.3. Kết quả tiền xử lý dữ liệu V2
 
 | Giai đoạn | Số bản ghi |
 |---|---:|
@@ -97,14 +165,22 @@ và tái thực hiện quy trình tiền xử lý.
 | Dữ liệu có giá hoặc diện tích không hợp lệ | 2.146 |
 | Dữ liệu sau tiền xử lý sơ bộ | 75.325 |
 | Dữ liệu tách riêng ở bước rà soát | 30.180 |
-| Dữ liệu sạch cuối cùng V2 | 45.145 |
+| Dữ liệu sạch cuối cùng | 45.145 |
 
-Dữ liệu sạch gồm 45.145 bản ghi và 11 thuộc tính,
-được lưu tại:
+Dữ liệu sạch ban đầu gồm 45.145 bản ghi
+và 11 thuộc tính.
 
-`data/processed/cleaned_data.csv`
+Đường dẫn dữ liệu:
 
-### 6.2. Các thuộc tính dữ liệu
+```text
+data/processed/cleaned_data.csv
+```
+
+Các thao tác quản lý dữ liệu trong ứng dụng
+có thể làm thay đổi số bản ghi trong SQLite,
+nhưng không ghi đè lên file dữ liệu huấn luyện.
+
+### 6.4. Các thuộc tính dữ liệu
 
 | Thuộc tính | Ý nghĩa | Đơn vị |
 |---|---|---|
@@ -122,214 +198,585 @@ Dữ liệu sạch gồm 45.145 bản ghi và 11 thuộc tính,
 
 Biến mục tiêu của bài toán Machine Learning là `price`.
 
-Các thuộc tính đầu vào được lựa chọn dựa trên
-đặc điểm của bất động sản và kết quả thử nghiệm mô hình.
+### 6.5. Chất lượng dữ liệu
 
-## 7. Quy trình hoạt động của hệ thống
+Một số thuộc tính có tỷ lệ thiếu tương đối cao,
+đặc biệt là số tầng, mặt tiền và số phòng.
+
+Các giá trị thiếu của thuộc tính không bắt buộc
+được giữ lại và xử lý phù hợp trong pipeline
+Machine Learning.
+
+Các bản ghi có cùng giá trị thuộc tính không
+nhất thiết đại diện cho cùng một bất động sản.
+
+Báo cáo chi tiết:
+
+- [Báo cáo chất lượng dữ liệu](reports/data_quality_report.md)
+- [Từ điển dữ liệu](reports/data_dictionary.csv)
+- [Thống kê tiền xử lý](reports/preprocessing_stats.json)
+
+## 7. Kiến trúc hệ thống
 
 ```mermaid
 flowchart TD
-    A[Dữ liệu bất động sản gốc] --> B[Tiền xử lý dữ liệu]
+    A[Dữ liệu Parquet gốc] --> B[Tiền xử lý dữ liệu]
     B --> C[Dữ liệu sạch V2]
-    C --> D[Huấn luyện Machine Learning]
-    C --> E[Cơ sở dữ liệu SQLite]
-    C --> F[Phân tích và trực quan hóa]
-    D --> G[Mô hình dự đoán]
-    G --> H[Ứng dụng Streamlit]
-    E --> H
-    F --> H
-    H --> I[Người dùng]
+
+    C --> D[Pipeline Machine Learning]
+    D --> E[Huấn luyện và đánh giá]
+    E --> F[Saved Model]
+
+    C --> G[SQLite Database]
+
+    G --> H[Quản lý dữ liệu]
+    G --> I[Phân tích dữ liệu]
+    G --> J[Tổng quan]
+
+    F --> K[Dự đoán giá nhà]
+    C --> K
+
+    K --> L[Lưu lịch sử dự đoán]
+    L --> G
+
+    H --> M[Streamlit UI]
+    I --> M
+    J --> M
+    K --> M
+    G --> N[Tra cứu lịch sử]
+    N --> M
+
+    M --> O[Người dùng]
 ```
 
-Sơ đồ mô tả kiến trúc của hệ thống.
+Hệ thống được tổ chức thành bốn thành phần chính:
+
+| Thành phần | Chức năng |
+|---|---|
+| Data Processing | Khảo sát, làm sạch và chuẩn hóa dữ liệu |
+| Machine Learning | Huấn luyện, đánh giá và dự đoán |
+| Database | Lưu trữ dữ liệu và lịch sử |
+| UI & Integration | Giao diện và tích hợp chức năng |
+
+Dữ liệu quản lý và phân tích được đọc trực tiếp
+từ SQLite để đảm bảo tính đồng nhất.
+
+File CSV sạch được sử dụng để huấn luyện mô hình,
+khởi tạo cơ sở dữ liệu và cung cấp danh sách
+khu vực tham khảo cho form dự đoán.
+
 ## 8. Mô hình Machine Learning
 
-Nhóm thực hiện thử nghiệm các thuật toán hồi quy:
+### 8.1. Các thuật toán thử nghiệm
+
+Nhóm thực hiện thử nghiệm ba thuật toán hồi quy:
 
 - Linear Regression.
-- Decision Tree Regression.
-- Random Forest Regression.
+- Decision Tree Regressor.
+- Random Forest Regressor.
 
-Các chỉ số đánh giá:
+### 8.2. Đặc trưng đầu vào
 
-- MAE (Mean Absolute Error).
-- RMSE (Root Mean Squared Error).
-- R² (Coefficient of Determination).
+Mô hình sử dụng 9 đặc trưng:
 
-### Kết quả đánh giá hiện tại
+| Đặc trưng | Ý nghĩa |
+|---|---|
+| area | Diện tích |
+| bedrooms | Số phòng ngủ |
+| bathrooms | Số phòng vệ sinh |
+| floors | Số tầng |
+| frontage_width | Chiều rộng mặt tiền |
+| tong_so_phong | Tổng số phòng ngủ và phòng vệ sinh |
+| dien_tich_san | Diện tích sàn ước tính |
+| district | Quận/huyện |
+| ward | Phường/xã |
 
-| Mô hình | MAE (tỷ VND) | RMSE (tỷ VND) | R² |
-|---|---:|---:|---:|
-| Linear Regression | 11,354 | 107,954 | -11,383 |
-| Decision Tree | 5,626 | 18,893 | 0,6207 |
-| Random Forest | 4,649 | 15,829 | 0,7338 |
+Hai đặc trưng `tong_so_phong` và `dien_tich_san`
+được tạo từ các thuộc tính đầu vào tương ứng.
 
-Random Forest đạt kết quả tốt nhất trong lần đánh giá hiện tại.
+Giá nhà không được sử dụng làm đặc trưng đầu vào
+để dự đoán chính giá nhà.
 
-Các kết quả trên là kết quả thử nghiệm ban đầu.
-Nhóm cần tiếp tục kiểm soát sự trùng lặp giữa tập train
-và test, hoàn thiện phương pháp lựa chọn mô hình và
-cập nhật kết quả sau khi đánh giá lại.
+### 8.3. Pipeline huấn luyện
 
-Mô hình đã lưu:
+Quy trình huấn luyện bao gồm:
 
-`machine_learning/saved_model.joblib`
+- Chuẩn hóa dữ liệu đầu vào.
+- Tạo các đặc trưng bổ sung.
+- Xử lý giá trị thiếu.
+- Mã hóa các thuộc tính phân loại.
+- Áp dụng biến đổi log1p cho biến mục tiêu.
+- Huấn luyện và đánh giá mô hình bằng pipeline.
+- Chuyển kết quả dự đoán về đơn vị VND.
+
+Quy trình chuẩn bị đặc trưng được sử dụng thống nhất
+giữa huấn luyện và dự đoán.
+
+### 8.4. Phương pháp đánh giá
+
+Để giảm nguy cơ rò rỉ dữ liệu giữa tập huấn luyện
+và tập kiểm thử, nhóm sử dụng GroupShuffleSplit.
+
+Các bản ghi có cùng bộ 9 đặc trưng đầu vào
+được đưa vào cùng một nhóm.
+
+| Nội dung | Giá trị |
+|---|---:|
+| Tổng số bản ghi | 45.145 |
+| Tập huấn luyện | 36.152 |
+| Tập kiểm thử | 8.993 |
+| Random state | 42 |
+| Số nhóm trùng giữa Train và Test | 0 |
+| Cross-validation | GroupKFold |
+| Số fold | 5 |
+
+Mô hình được lựa chọn dựa trên RMSE trung bình
+của cross-validation trên tập huấn luyện.
+
+Tập kiểm thử chỉ được sử dụng để đánh giá
+mô hình đã được lựa chọn.
+
+### 8.5. Kết quả lựa chọn mô hình
+
+| Mô hình | CV RMSE (tỷ VND) |
+|---|---:|
+| Linear Regression | 72,370 |
+| Decision Tree Regressor | 16,511 |
+| **Random Forest Regressor** | **15,170** |
+
+Random Forest Regressor được lựa chọn vì có
+CV RMSE thấp nhất trong ba thuật toán thử nghiệm.
+
+### 8.6. Kết quả đánh giá trên tập Test
+
+| Chỉ số | Kết quả |
+|---|---:|
+| Mô hình | Random Forest Regressor |
+| MAE | 4,822 tỷ VND |
+| RMSE | 14,302 tỷ VND |
+| R² | 0,7524 |
+
+Kết quả được ghi nhận trong lần huấn luyện
+và đánh giá ngày 12/12/2026.
+
+MAE thể hiện sai số tuyệt đối trung bình.
+
+RMSE nhấn mạnh các trường hợp có sai số lớn.
+
+R² phản ánh mức độ mô hình giải thích
+sự biến thiên của biến mục tiêu trên tập kiểm thử.
+R² không phải tỷ lệ dự đoán chính xác.
+
+Mặc dù Random Forest đạt kết quả tốt nhất trong
+lần thử nghiệm này, sai số tuyệt đối vẫn còn lớn.
+Kết quả chỉ phù hợp với mục đích tham khảo.
+
+Phương pháp chia nhóm giúp hạn chế sự trùng lặp
+của bộ đặc trưng giữa Train và Test,
+nhưng không đảm bảo loại bỏ toàn bộ các tin đăng
+khác nhau của cùng một bất động sản.
+
+### 8.7. Mô hình đã lưu
+
+```text
+machine_learning/saved_model.joblib
+```
+
+File mô hình chứa pipeline đã huấn luyện,
+tên mô hình và thông tin đặc trưng đầu vào.
 
 Báo cáo đánh giá:
 
 - [Model Evaluation CSV](reports/model_evaluation.csv)
 - [Model Evaluation Report](reports/model_evaluation.md)
 
-## 9. Các chức năng của ứng dụng
+## 9. Cơ sở dữ liệu
 
-### Trang tổng quan
+Ứng dụng sử dụng SQLite để lưu trữ dữ liệu
+nhà ở và lịch sử dự đoán.
 
-- Hiển thị thông tin chung về ứng dụng.
-- Hiển thị các chỉ số thống kê dữ liệu.
+### 9.1. Các bảng dữ liệu
 
-### Quản lý dữ liệu
+| Bảng | Chức năng |
+|---|---|
+| houses | Lưu thông tin bất động sản |
+| prediction_history | Lưu kết quả và thông tin đầu vào dự đoán |
+| app_metadata | Lưu thông tin trạng thái khởi tạo dữ liệu |
 
-- Hiển thị danh sách dữ liệu nhà ở.
-- Tìm kiếm và lọc theo các tiêu chí.
-- Xuất dữ liệu CSV.
-- Thêm, sửa và xóa dữ liệu thông qua SQLite.
-  
-### Phân tích dữ liệu
+### 9.2. Quan hệ dữ liệu
 
-- Thống kê giá bán và diện tích.
-- Phân tích dữ liệu theo khu vực.
-- Trực quan hóa các đặc điểm bất động sản.
+```mermaid
+erDiagram
+    HOUSES o|--o{ PREDICTION_HISTORY : references
 
-### Dự đoán giá nhà
+    HOUSES {
+        integer id PK
+        real area
+        text province
+        text district
+        text ward
+        text street
+        text house_type
+        integer bedrooms
+        integer bathrooms
+        integer floors
+        real frontage_width
+        real price
+        text created_at
+    }
 
-- Nhập các thông tin của bất động sản.
-- Kiểm tra dữ liệu đầu vào.
-- Sử dụng mô hình Machine Learning để dự đoán giá.
-  
-### Lịch sử dự đoán
+    PREDICTION_HISTORY {
+        integer id PK
+        integer house_id FK
+        real area
+        text province
+        text district
+        text ward
+        text street
+        text house_type
+        integer bedrooms
+        integer bathrooms
+        integer floors
+        real frontage_width
+        real predicted_price
+        text model_name
+        text created_at
+    }
 
-- Hiển thị thông tin lịch sử dự đoán.
-- Lưu trữ lâu dài bằng SQLite.
-  
+    APP_METADATA {
+        text key PK
+        text value
+    }
+```
 
-## 10. Cấu trúc thư mục hiện tại
+Một kết quả dự đoán có thể không liên kết
+với bản ghi nhà ở có sẵn.
+
+### 9.3. Chức năng cơ sở dữ liệu
+
+- Khởi tạo bảng dữ liệu tự động.
+- Nhập dữ liệu sạch từ CSV.
+- Kiểm soát việc nhập dữ liệu lặp lại.
+- Thêm, đọc, cập nhật và xóa bản ghi.
+- Tìm kiếm và lọc dữ liệu.
+- Kiểm tra tính hợp lệ của dữ liệu đầu vào.
+- Lưu trữ và truy xuất lịch sử dự đoán.
+- Sử dụng khóa ngoại và chỉ mục.
+- Hỗ trợ cập nhật cấu trúc cơ sở dữ liệu cũ.
+
+File SQLite được tạo trong quá trình chạy:
+
+```text
+database/price_prediction.db
+```
+
+File này chứa dữ liệu sử dụng cục bộ
+và không cần đưa vào các commit mới.
+
+## 10. Chức năng ứng dụng
+
+Ứng dụng gồm 5 trang chức năng.
+
+### 10.1. Tổng quan
+
+- Hiển thị tổng số bản ghi.
+- Hiển thị giá rao bán trung bình.
+- Hiển thị giá rao bán trung vị.
+- Hiển thị diện tích trung bình.
+- Biểu đồ phân bố giá rao bán.
+- Biểu đồ giá trung bình theo khu vực.
+- Điều hướng nhanh đến trang dự đoán.
+
+### 10.2. Quản lý dữ liệu
+
+- Tra cứu danh sách bất động sản.
+- Lọc theo quận/huyện và loại nhà.
+- Tìm kiếm theo tên đường hoặc ID.
+- Lọc theo khoảng giá và diện tích.
+- Phân trang dữ liệu.
+- Thêm, sửa và xóa dữ liệu.
+- Xác nhận trước khi xóa.
+- Xuất kết quả lọc sang CSV.
+- Thống kê giá trị thiếu và dòng trùng thuộc tính.
+
+### 10.3. Phân tích dữ liệu
+
+- Thống kê giá và diện tích.
+- Lọc dữ liệu theo khu vực và loại nhà.
+- Biểu đồ phân bố giá.
+- Biểu đồ mối quan hệ diện tích và giá.
+- So sánh giá trung bình theo khu vực.
+- Thống kê số lượng bản ghi theo khu vực.
+- So sánh giá theo loại nhà.
+- Bảng thống kê chi tiết.
+
+### 10.4. Dự đoán giá nhà
+
+- Nhập thông tin bất động sản.
+- Lựa chọn khu vực và phường/xã.
+- Kiểm tra các giá trị đầu vào.
+- Dự đoán giá bằng mô hình Machine Learning.
+- Hiển thị kết quả theo VND và tỷ VND.
+- Hiển thị thông tin bất động sản đã dự đoán.
+- Lưu lịch sử vào SQLite.
+- Điều hướng đến trang lịch sử dự đoán.
+
+### 10.5. Lịch sử dự đoán
+
+- Hiển thị danh sách kết quả đã lưu.
+- Thống kê lịch sử dự đoán.
+- Tìm kiếm theo địa chỉ.
+- Lọc theo mô hình.
+- Phân trang kết quả.
+- Hiển thị thời gian theo giờ Việt Nam.
+- Xuất lịch sử sang CSV.
+
+### 10.6. Thiết kế giao diện
+
+Giao diện sử dụng Streamlit kết hợp HTML/CSS,
+với bảng màu xanh ngọc và trắng.
+
+Theme dùng chung được quản lý tại:
+
+```text
+.streamlit/config.toml
+views/ui_theme.py
+```
+
+Các trang được tích hợp thông qua thanh điều hướng
+bên trái của ứng dụng.
+
+## 11. Cấu trúc thư mục
 
 ```text
 HousePricePredict/
-|
-|-- data/
-|   |-- processed/
-|       |-- cleaned_data.csv
-|
-|-- preprocessing/
-|   |-- preprocessing.py
-|   |-- classify_data.py
-|   |-- classify_data_v4.py
-|   |-- review_and_clean.py
-|   |-- finalize_member1.py
-|   |-- inspect_data.py
-|   |-- inspect_anomalies.py
-|   |-- test_member1.py
-|   |-- legacy_decisions.json
-|
-|-- machine_learning/
-|   |-- __init__.py
-|   |-- train_model.py
-|   |-- predict.py
-|   |-- evaluate_model.py
-|   |-- pipeline_components.py
-|   |-- saved_model.joblib
-|
-|-- database/
-|   |-- database.py
-|   |-- schema.sql
-|   |-- price_prediction.db
-|
-|-- views/
-|   |-- data_analysis.py
-|   |-- data_management.py
-|   |-- price_prediction.py
-|   |-- prediction_history.py
-|
-|-- test/
-|   |-- test_database.py
-|   |-- test_prediction.py
-|
-|-- reports/
-|   |-- data_dictionary.csv
-|   |-- data_inspection.txt
-|   |-- data_quality_report.md
-|   |-- model_contract.json
-|   |-- preprocessing_stats.json
-|   |-- model_evaluation.csv
-|   |-- model_evaluation.md
-|
-|-- app.py
-|-- README.md
-|-- README_MEMBER1.md
-|-- requirements_member1.txt
-|-- requirements.txt
-|-- .gitignore
+├── .streamlit/
+│   └── config.toml
+│
+├── data/
+│   ├── raw/
+│   │   └── house_raw.parquet
+│   └── processed/
+│       └── cleaned_data.csv
+│
+├── preprocessing/
+│   ├── preprocessing.py
+│   ├── classify_data.py
+│   ├── classify_data_v4.py
+│   ├── review_and_clean.py
+│   ├── finalize_member1.py
+│   ├── inspect_data.py
+│   ├── inspect_anomalies.py
+│   ├── test_member1.py
+│   └── legacy_decisions.json
+│
+├── machine_learning/
+│   ├── __init__.py
+│   ├── train_model.py
+│   ├── predict.py
+│   ├── evaluate_model.py
+│   ├── pipeline_components.py
+│   └── saved_model.joblib
+│
+├── database/
+│   ├── database.py
+│   ├── schema.sql
+│   └── price_prediction.db
+│
+├── views/
+│   ├── data_management.py
+│   ├── data_analysis.py
+│   ├── price_prediction.py
+│   ├── prediction_history.py
+│   └── ui_theme.py
+│
+├── test/
+│   ├── test_database.py
+│   ├── test_prediction.py
+│   └── test_ml_training.py
+│
+├── reports/
+│   ├── data_dictionary.csv
+│   ├── data_inspection.txt
+│   ├── data_quality_report.md
+│   ├── model_contract.json
+│   ├── preprocessing_stats.json
+│   ├── model_evaluation.csv
+│   └── model_evaluation.md
+│
+├── app.py
+├── requirements.txt
+├── requirements_member1.txt
+├── README_MEMBER1.md
+├── README.md
+└── .gitignore
 ```
 
-## 11. Hướng dẫn cài đặt và chạy ứng dụng
+Cấu trúc trên mô tả các thành phần chính khi
+chạy dự án cục bộ.
 
-### 11.1. Yêu cầu môi trường
+File dữ liệu gốc, các dữ liệu trung gian,
+môi trường ảo và cơ sở dữ liệu phát sinh khi chạy
+có thể không được lưu trong kho mã nguồn.
+
+## 12. Hướng dẫn cài đặt
+
+### 12.1. Yêu cầu môi trường
 
 - Python 3.12.
 - Git.
 - Visual Studio Code hoặc IDE tương đương.
 - Trình duyệt web.
 
-Khuyến nghị sử dụng cùng phiên bản Python và Scikit-learn
+Khuyến nghị sử dụng cùng phiên bản Scikit-learn
 với môi trường đã huấn luyện mô hình.
 
-### 11.2. Tải mã nguồn
-
-Mở PowerShell và thực hiện:
+### 12.2. Tải mã nguồn
 
 ```powershell
 git clone https://github.com/Phan-le-my-huyen/HousePricePredict.git
 cd HousePricePredict
 ```
 
-### 11.3. Cài đặt và chạy (Python 3.12)
+### 12.3. Tạo môi trường ảo
 
 ```powershell
 py -3.12 -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-streamlit run app.py
 ```
 
-## 12. Kiểm thử
-
-### Kiểm thử chức năng dự đoán
+Kích hoạt môi trường ảo trên Windows PowerShell:
 
 ```powershell
-python test/test_prediction.py
+.\.venv\Scripts\Activate.ps1
 ```
 
-Kết quả: 2/2 bài kiểm thử thành công.
+Nếu PowerShell chặn việc kích hoạt:
 
-### Kiểm thử tiền xử lý dữ liệu
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+.\.venv\Scripts\Activate.ps1
+```
+
+### 12.4. Cài đặt thư viện
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Kiểm tra thư viện:
+
+```powershell
+python -m pip check
+```
+
+### 12.5. Chuẩn bị dữ liệu và mô hình
+
+Đảm bảo có hai file:
+
+```text
+data/processed/cleaned_data.csv
+machine_learning/saved_model.joblib
+```
+
+Nếu file dữ liệu sạch không có trong kho mã nguồn,
+cần nhận file từ nhóm theo phương thức chia sẻ
+được phép hoặc tái tạo theo hướng dẫn thành viên 1.
+
+Nếu chưa có file mô hình, thực hiện huấn luyện
+theo hướng dẫn tại mục 14.
+
+### 12.6. Chạy ứng dụng
+
+```powershell
+python -m streamlit run app.py
+```
+
+Địa chỉ mặc định:
+
+```text
+http://localhost:8501
+```
+
+Nếu cổng mặc định đang được sử dụng,
+Streamlit có thể chọn một cổng khác.
+
+Trong lần khởi động đầu tiên, ứng dụng sẽ
+khởi tạo SQLite và nhập dữ liệu sạch.
+
+## 13. Kiểm thử hệ thống
+
+### 13.1. Kiểm thử tiền xử lý
 
 ```powershell
 python preprocessing/test_member1.py
 ```
 
-Tổng số bài kiểm thử thành công: 6/6.
-
-### Tái tạo dữ liệu sạch
-
-Chỉ thực hiện khi cần tái tạo dữ liệu và đã có file:
-
-`data/raw/house_raw.parquet`
-
-Sao lưu các báo cáo đã chỉnh sửa trước khi chạy lại.
+### 13.2. Kiểm thử Machine Learning
 
 ```powershell
-.\.venv\Scripts\python.exe preprocessing/finalize_member1.py
+python test/test_ml_training.py
+python test/test_prediction.py
+```
+
+### 13.3. Kiểm thử cơ sở dữ liệu
+
+```powershell
+python test/test_database.py
+```
+
+### 13.4. Chạy bộ kiểm thử
+
+```powershell
+python -m unittest discover -s test -p "test_*.py" -v
+```
+
+### 13.5. Kết quả kiểm thử đã ghi nhận
+
+| Nhóm kiểm thử | Số bài kiểm thử thành công |
+|---|---:|
+| Tiền xử lý dữ liệu | 6/6 |
+| Huấn luyện Machine Learning | 6/6 |
+| Chức năng dự đoán | 11/11 |
+| Cơ sở dữ liệu | 23/23 |
+| Tổng cộng | 46/46 |
+
+Đây là kết quả kiểm thử mô-đun đã ghi nhận
+trong quá trình phát triển.
+
+Cần chạy lại các bài kiểm thử sau khi thay đổi
+mã nguồn hoặc môi trường thực thi.
+
+### 13.6. Kiểm thử tích hợp
+
+Các chức năng cần kiểm tra trước khi bàn giao:
+
+- Khởi động ứng dụng.
+- Điều hướng giữa 5 trang.
+- Đọc và hiển thị dữ liệu SQLite.
+- Tìm kiếm và lọc dữ liệu.
+- Thêm, sửa và xóa bản ghi kiểm thử.
+- Xuất dữ liệu CSV.
+- Dự đoán giá nhà.
+- Kiểm tra dữ liệu đầu vào không hợp lệ.
+- Lưu và truy xuất lịch sử dự đoán.
+- Kiểm tra dữ liệu sau khi khởi động lại.
+
+## 14. Tái tạo dữ liệu và mô hình
+
+### 14.1. Tái tạo dữ liệu sạch
+
+Chỉ thực hiện khi cần thiết và đã có đúng
+file dữ liệu gốc của nhóm:
+
+```text
+data/raw/house_raw.parquet
+```
+
+Cần sao lưu các dữ liệu và báo cáo
+trước khi chạy lại quy trình tiền xử lý.
+
+```powershell
+python preprocessing/finalize_member1.py
 ```
 
 Kết quả đã ghi nhận:
@@ -338,79 +785,115 @@ Kết quả đã ghi nhận:
 Preprocessed: 75325; final: 45145; held: 30180
 ```
 
+Tham khảo:
 
-## 13. Tiến độ thực hiện
+[Hướng dẫn thành viên 1](README_MEMBER1.md)
 
-- [x] Thu thập và khảo sát dữ liệu.
-- [x] Tiền xử lý và làm sạch dữ liệu V2.
-- [x] Xây dựng từ điển và báo cáo chất lượng dữ liệu.
-- [x] Kiểm thử quy trình tiền xử lý.
-- [x] Xây dựng và huấn luyện các mô hình Machine Learning.
-- [x] Lưu mô hình và kết quả đánh giá ban đầu.
-- [x] Xây dựng giao diện Streamlit.
-- [x] Xây dựng chức năng phân tích và trực quan hóa.
-- [ ] Hoàn thiện phương pháp đánh giá mô hình.
-- [x] Hoàn thiện cơ sở dữ liệu SQLite và CRUD.
-- [x] Tích hợp mô hình Machine Learning vào giao diện.
-- [x] Tích hợp cơ sở dữ liệu và lịch sử dự đoán.
-- [ ] Kiểm thử toàn bộ ứng dụng.
-- [ ] Hoàn thiện báo cáo và slide thuyết trình.
+### 14.2. Huấn luyện lại mô hình
 
-## 14. Hạn chế và hướng phát triển
+```powershell
+python -m machine_learning.train_model
+```
 
-### Hạn chế
+Quá trình huấn luyện tạo hoặc cập nhật:
 
-- Dữ liệu phản ánh giá rao bán, không phải giá giao dịch.
+```text
+machine_learning/saved_model.joblib
+reports/model_evaluation.csv
+reports/model_evaluation.md
+```
+
+### 14.3. Xem kết quả đánh giá
+
+```powershell
+python -m machine_learning.evaluate_model
+```
+
+Không cần huấn luyện lại mô hình nếu chỉ sử dụng
+ứng dụng và đã có file mô hình tương thích.
+
+Việc huấn luyện lại không tự động cập nhật
+các bản ghi hiện có trong SQLite.
+
+## 15. Hạn chế và hướng phát triển
+
+### 15.1. Hạn chế
+
+- Dữ liệu phản ánh giá rao bán, không phải
+  giá giao dịch thực tế.
 - Phạm vi dữ liệu giới hạn tại Thành phố Hồ Chí Minh.
 - Một số thuộc tính có tỷ lệ thiếu cao.
-- Dữ liệu chưa phản ánh đầy đủ biến động thị trường hiện tại.
-- Các quy tắc phân loại vẫn có khả năng xảy ra sai sót.
-- Mô hình dự đoán có thể có sai số lớn đối với các
-  bất động sản nằm ngoài phân bố dữ liệu huấn luyện.
+- Chưa phản ánh đầy đủ biến động theo thời gian
+  của thị trường bất động sản.
+- Các quy tắc phân loại có thể còn sai sót.
+- Có thể tồn tại nhiều tin đăng về cùng một căn nhà.
+- Sai số dự đoán còn lớn, đặc biệt với các
+  bất động sản có đặc điểm khác biệt.
+- Mô hình chưa được đánh giá trên một nguồn
+  dữ liệu độc lập hoàn toàn.
+- Ứng dụng chưa có hệ thống phân quyền người dùng.
 
-### Hướng phát triển
+### 15.2. Hướng phát triển
 
-- Bổ sung và cập nhật dữ liệu bất động sản.
-- Cải thiện chất lượng dữ liệu đầu vào.
+- Bổ sung và cập nhật nguồn dữ liệu.
+- Cải thiện khả năng xử lý dữ liệu thiếu.
+- Nhận diện và loại bỏ tin đăng trùng lặp.
+- Bổ sung đặc trưng vị trí và tiện ích xung quanh.
 - Tối ưu hóa mô hình Machine Learning.
-- Hoàn thiện khả năng quản lý và tìm kiếm dữ liệu.
-- Nâng cao trải nghiệm người dùng.
+- Nghiên cứu phương pháp định lượng độ bất định.
+- Bổ sung xác thực và phân quyền người dùng.
 - Nghiên cứu triển khai ứng dụng trực tuyến.
+- Xây dựng kiểm thử tích hợp tự động.
 
-## 15. Tài liệu dự án
+## 16. Tài liệu dự án
 
-- [Hướng dẫn thành viên 1](README_MEMBER1.md)
-- [Báo cáo chất lượng dữ liệu](reports/data_quality_report.md)
-- [Từ điển dữ liệu](reports/data_dictionary.csv)
-- [Quy ước dữ liệu Machine Learning](reports/model_contract.json)
-- [Thống kê tiền xử lý](reports/preprocessing_stats.json)
-- [Báo cáo đánh giá mô hình](reports/model_evaluation.md)
+| Tài liệu | Đường dẫn |
+|---|---|
+| Hướng dẫn tiền xử lý | [README_MEMBER1.md](README_MEMBER1.md) |
+| Báo cáo chất lượng dữ liệu | [data_quality_report.md](reports/data_quality_report.md) |
+| Từ điển dữ liệu | [data_dictionary.csv](reports/data_dictionary.csv) |
+| Thống kê tiền xử lý | [preprocessing_stats.json](reports/preprocessing_stats.json) |
+| Khảo sát dữ liệu | [data_inspection.txt](reports/data_inspection.txt) |
+| Quy ước dữ liệu mô hình | [model_contract.json](reports/model_contract.json) |
+| Báo cáo đánh giá mô hình | [model_evaluation.md](reports/model_evaluation.md) |
+| Kết quả đánh giá | [model_evaluation.csv](reports/model_evaluation.csv) |
 
-## 16. Tài liệu tham khảo
+## 17. Tài liệu tham khảo
 
+- [Vietnam Real Estates Dataset](https://huggingface.co/datasets/tinixai/vietnam-real-estates)
 - [Python Documentation](https://docs.python.org/3/)
 - [Pandas Documentation](https://pandas.pydata.org/docs/)
 - [NumPy Documentation](https://numpy.org/doc/)
 - [Scikit-learn Documentation](https://scikit-learn.org/stable/)
 - [Streamlit Documentation](https://docs.streamlit.io/)
 - [SQLite Documentation](https://www.sqlite.org/docs.html)
-- [Vietnam Real Estates Dataset](https://huggingface.co/datasets/tinixai/vietnam-real-estates)
+- [Plotly Documentation](https://plotly.com/python/)
+- [Git Documentation](https://git-scm.com/doc)
 
-## 17. Điều khoản sử dụng
+## 18. Điều khoản sử dụng
 
-Dự án được thực hiện với mục đích học tập và nghiên cứu.
+Dự án được thực hiện với mục đích học tập
+và nghiên cứu.
 
-Việc sử dụng và chia sẻ bộ dữ liệu cần tuân thủ
+Việc sử dụng và chia sẻ bộ dữ liệu phải tuân thủ
 giấy phép CC BY-NC 4.0 được công bố tại nguồn dữ liệu
 và các quy định liên quan đến bảo vệ thông tin cá nhân.
 
-Kết quả dự đoán chỉ mang tính tham khảo, không thay thế
-cho hoạt động thẩm định giá bất động sản chuyên nghiệp.
+Giấy phép dữ liệu không mặc nhiên là giấy phép
+của toàn bộ mã nguồn ứng dụng.
+
+Kết quả dự đoán chỉ mang tính tham khảo,
+không phải giá giao dịch thực tế và không thay thế
+cho hoạt động thẩm định giá chuyên nghiệp.
 
 ---
 
-HousePricePredict – Nhóm PYTHON
+<div align="center">
+
+**HousePricePredict – Nhóm PYTHON**
 
 Khoa Công nghệ thông tin
 
 Trường Đại học Sư phạm Thành phố Hồ Chí Minh
+
+</div>

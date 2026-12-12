@@ -1,18 +1,22 @@
+
 # Python cache
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
 
 # Virtual environment
 .venv/
 venv/
 env/
 
-# VS Code
+# IDE
 .vscode/
+.idea/
 
 # Sensitive information
 .env
+.env.*
 .streamlit/secrets.toml
 
 # Datasets
@@ -29,8 +33,16 @@ archive/
 
 # Temporary files
 ~$*.xlsx
+*.tmp
+*.log
+
+# Operating system files
 Thumbs.db
 Desktop.ini
+.DS_Store
 
 # SQLite database files (generated locally)
 database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm

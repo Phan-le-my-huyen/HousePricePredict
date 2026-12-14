@@ -21,6 +21,8 @@ env/
 
 # Datasets
 data/raw/
+data/processed/*
+!data/processed/cleaned_data.csv
 
 # Review reports containing listing content
 reports/review_sample.csv
@@ -45,3 +47,5 @@ database/*.db
 database/*.db-journal
 database/*.db-wal
 database/*.db-shm
+
+

@@ -50,7 +50,7 @@ py --version
 Cài đặt các thư viện cần thiết:
 
 ```powershell
-py -m pip install -r requirements_member1.txt
+py -m pip install -r requirements.txt
 ```
 
 ## 6. Hướng dẫn chạy chương trình

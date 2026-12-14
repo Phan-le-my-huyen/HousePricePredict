@@ -113,7 +113,7 @@ def report(final, reviewed, stats, mode, inspection, raw_hash):
       "- Cần nhóm xác nhận phạm vi và tên cột; kiểm tra thủ công mẫu giữ/loại trước nghiệm thu."]
     if inspection:
         lines += ["","## 5. Khảo sát dữ liệu gốc","```json",json.dumps(inspection,ensure_ascii=False,indent=2),"```"]
-    (REPORTS/"data_quality_report.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    (REPORTS/"data_quality_report_auto.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     (REPORTS/"model_contract.json").write_text(json.dumps({"target":"price","unit":"VND",
         "features":FEATURES,"baseline_features":BASE_FEATURES,"context":CONTEXT,"rows":len(final),"mode":mode},ensure_ascii=False,indent=2),encoding="utf-8")
 

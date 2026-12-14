@@ -568,6 +568,7 @@ HousePricePredict/
 │   ├── inspect_data.py
 │   ├── inspect_anomalies.py
 │   ├── test_member1.py
+│   ├── download_data.py
 │   └── legacy_decisions.json
 │
 ├── machine_learning/
@@ -606,7 +607,6 @@ HousePricePredict/
 │
 ├── app.py
 ├── requirements.txt
-├── requirements_member1.txt
 ├── README_MEMBER1.md
 ├── README.md
 └── .gitignore
@@ -765,12 +765,27 @@ Các chức năng cần kiểm tra trước khi bàn giao:
 
 ### 14.1. Tái tạo dữ liệu sạch
 
-Chỉ thực hiện khi cần thiết và đã có đúng
-file dữ liệu gốc của nhóm:
+Chỉ thực hiện khi cần thiết.
+
+**Bước 1: Tải dữ liệu gốc.**
+
+Script tải shard đầu tiên (`shard_0000.parquet`,
+khoảng 170 MB, 350.075 bản ghi) từ Hugging Face:
+
+```powershell
+python preprocessing/download_data.py
+```
+
+Kết quả:
 
 ```text
 data/raw/house_raw.parquet
 ```
+
+Thư mục `data/raw/` không được đưa lên kho mã nguồn
+do dung lượng lớn và ràng buộc giấy phép CC BY-NC 4.0.
+
+**Bước 2: Chạy quy trình tiền xử lý.**
 
 Cần sao lưu các dữ liệu và báo cáo
 trước khi chạy lại quy trình tiền xử lý.
@@ -784,6 +799,14 @@ Kết quả đã ghi nhận:
 ```text
 Preprocessed: 75325; final: 45145; held: 30180
 ```
+
+Dữ liệu sạch `data/processed/cleaned_data.csv` sau khi
+chạy lại từ dữ liệu tải mới trùng khớp với bản đã lưu
+trong kho mã nguồn.
+
+Báo cáo chất lượng dữ liệu tự sinh được ghi tại
+`reports/data_quality_report_auto.md`, không ghi đè
+báo cáo `reports/data_quality_report.md`.
 
 Tham khảo:
 

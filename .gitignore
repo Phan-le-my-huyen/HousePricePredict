@@ -21,7 +21,6 @@ env/
 
 # Datasets
 data/raw/
-data/processed/*.csv
 
 # Review reports containing listing content
 reports/review_sample.csv

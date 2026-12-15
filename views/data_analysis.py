@@ -358,54 +358,188 @@ def render_data_analysis():
     st.plotly_chart(fig4, use_container_width=True)
 
     # ======================================
-    # 10. GIÁ THEO LOẠI NHÀ
+    # 10. GIÁ THEO SỐ PHÒNG NGỦ
     # ======================================
 
     st.divider()
-    st.subheader("4. So sánh giá theo loại nhà")
+    st.subheader("4. So sánh giá theo số phòng ngủ")
 
-    type_stats = (
-        filtered_df.groupby("house_type")
-        .agg(
-            gia_trung_binh=("price", "mean"),
-            so_luong=("price", "count")
+    bed_df = filtered_df.dropna(subset=["bedrooms"]).copy()
+
+    if bed_df.empty:
+        st.info("Không có dữ liệu số phòng ngủ để vẽ biểu đồ.")
+    else:
+        # Gộp các căn từ 8 phòng ngủ trở lên thành một nhóm
+        bed_df["bed_group"] = bed_df["bedrooms"].clip(upper=8).astype(int)
+
+        bed_stats = (
+            bed_df.groupby("bed_group")
+            .agg(
+                gia_trung_vi=("price", "median"),
+                so_luong=("price", "count")
+            )
+            .reset_index()
         )
-        .reset_index()
-        .sort_values("gia_trung_binh", ascending=False)
-    )
 
-    type_stats["gia_ty"] = (
-        type_stats["gia_trung_binh"] / 1e9
-    )
+        bed_stats["gia_ty"] = bed_stats["gia_trung_vi"] / 1e9
+        bed_stats["nhom"] = bed_stats["bed_group"].astype(str)
+        bed_stats.loc[
+            bed_stats["bed_group"] == 8, "nhom"
+        ] = "8+"
 
-    fig5 = px.bar(
-        type_stats,
-        x="house_type",
-        y="gia_ty",
-        text="gia_ty",
-        labels={
-            "house_type": "Loại nhà",
-            "gia_ty": "Giá trung bình (tỷ đồng)"
-        },
-        title="Giá nhà trung bình theo loại bất động sản",
-        color_discrete_sequence=["#279B80"]
-    )
+        fig5 = px.bar(
+            bed_stats,
+            x="nhom",
+            y="gia_ty",
+            text="gia_ty",
+            hover_data={"so_luong": True, "nhom": False},
+            labels={
+                "nhom": "Số phòng ngủ",
+                "gia_ty": "Giá trung vị (tỷ đồng)",
+                "so_luong": "Số lượng căn"
+            },
+            title="Giá nhà trung vị theo số phòng ngủ",
+            color_discrete_sequence=["#279B80"]
+        )
 
-    fig5.update_traces(
-        texttemplate="%{text:.2f}",
-        textposition="outside"
-    )
+        fig5.update_traces(
+            texttemplate="%{text:.2f}",
+            textposition="outside"
+        )
 
-    fig5.update_layout(
-        plot_bgcolor="white",
-        paper_bgcolor="white",
-        showlegend=False
-    )
+        fig5.update_layout(
+            plot_bgcolor="white",
+            paper_bgcolor="white",
+            showlegend=False
+        )
+        
+        fig5.update_xaxes(type="category")
 
-    st.plotly_chart(fig5, use_container_width=True)
+        st.plotly_chart(fig5, use_container_width=True)
+
+        st.caption(
+            f"Chỉ tính {len(bed_df):,} / {len(filtered_df):,} bản ghi "
+            "có thông tin số phòng ngủ. "
+            "Dùng giá trung vị vì giá nhà lệch mạnh về phía giá cao. "
+            "Di chuột vào cột để xem số lượng căn của từng nhóm."
+        )
 
     # ======================================
-    # 11. BẢNG THỐNG KÊ
+    # 11. HEATMAP TƯƠNG QUAN
+    # ======================================
+
+    st.divider()
+    st.subheader("5. Ma trận tương quan giữa các thuộc tính")
+
+    corr_labels = {
+        "price": "Giá",
+        "area": "Diện tích",
+        "bedrooms": "Phòng ngủ",
+        "bathrooms": "Phòng vệ sinh",
+        "floors": "Số tầng",
+        "frontage_width": "Mặt tiền"
+    }
+
+    corr_df = filtered_df[list(corr_labels)].rename(columns=corr_labels)
+
+    if len(corr_df) < 2:
+        st.info("Chưa đủ dữ liệu để tính tương quan.")
+    else:
+        # Spearman ít bị ảnh hưởng bởi giá trị cực đoan hơn Pearson
+        corr_matrix = corr_df.corr(method="spearman")
+
+        fig6 = px.imshow(
+            corr_matrix,
+            text_auto=".2f",
+            zmin=-1,
+            zmax=1,
+            color_continuous_scale="RdBu_r",
+            aspect="auto",
+            title="Hệ số tương quan Spearman"
+        )
+
+        fig6.update_layout(
+            plot_bgcolor="white",
+            paper_bgcolor="white"
+        )
+
+        st.plotly_chart(fig6, use_container_width=True)
+
+        st.caption(
+            "Giá trị gần 1: hai thuộc tính cùng tăng. "
+            "Gần -1: một tăng, một giảm. Gần 0: ít liên quan. "
+            "Tương quan không có nghĩa là quan hệ nhân quả. "
+            "Các ô thiếu dữ liệu được bỏ qua theo từng cặp thuộc tính."
+        )
+
+    # ======================================
+    # 12. BOXPLOT GIÁ THEO QUẬN
+    # ======================================
+
+    st.divider()
+    st.subheader("6. Phân bố giá nhà theo quận/huyện")
+
+    district_counts = filtered_df["district"].value_counts()
+
+    if len(district_counts) == 0:
+        st.info("Không có dữ liệu quận/huyện để vẽ biểu đồ.")
+    else:
+        max_districts = min(30, len(district_counts))
+        top_n = st.slider(
+            "Số quận/huyện hiển thị (theo số lượng tin nhiều nhất)",
+            min_value=min(3, max_districts),
+            max_value=max_districts,
+            value=min(10, max_districts),
+            key="analysis_boxplot_top_n"
+        )
+
+        top_districts = district_counts.head(top_n).index
+
+        box_df = filtered_df[
+            filtered_df["district"].isin(top_districts)
+        ].copy()
+        box_df["price_billion"] = box_df["price"] / 1e9
+
+        # Sắp xếp quận theo giá trung vị để dễ so sánh
+        order = (
+            box_df.groupby("district")["price_billion"]
+            .median()
+            .sort_values(ascending=False)
+            .index
+            .tolist()
+        )
+
+        fig7 = px.box(
+            box_df,
+            x="district",
+            y="price_billion",
+            category_orders={"district": order},
+            points=False,
+            log_y=True,
+            labels={
+                "district": "Quận/huyện",
+                "price_billion": "Giá nhà (tỷ đồng, thang log)"
+            },
+            title="Phân bố giá nhà theo quận/huyện",
+            color_discrete_sequence=["#279B80"]
+        )
+
+        fig7.update_layout(
+            plot_bgcolor="white",
+            paper_bgcolor="white",
+            showlegend=False
+        )
+
+        st.plotly_chart(fig7, use_container_width=True)
+
+        st.caption(
+            "Hộp thể hiện 50% số tin ở giữa, vạch trong hộp là giá trung vị. "
+            "Trục giá dùng thang log vì giá nhà chênh lệch rất lớn. "
+            "Các quận được sắp xếp theo giá trung vị giảm dần."
+        )
+
+    # ======================================
+    # 13. BẢNG THỐNG KÊ
     # ======================================
 
     st.divider()
